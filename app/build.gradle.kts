@@ -10,16 +10,27 @@ android {
         applicationId = "com.rdrgs.trens"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = "4"
+        versionCode = 5
+        versionName = "5"
+        vectorDrawables {
+            useSupportLibrary = false
+        }
+    }
+
+    buildFeatures {
+        buildConfig = false
+        resValues = false
+        shaders = false
     }
 
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            isCrunchPngs = false
             proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt")
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
             )
         }
     }
@@ -33,14 +44,25 @@ android {
     packaging {
         resources {
             excludes += setOf(
-                "META-INF/*.version",
-                "META-INF/DEPENDENCIES",
-                "META-INF/LICENSE*",
-                "META-INF/NOTICE*",
-                "META-INF/*.kotlin_module"
+                "META-INF/**",
+                "kotlin/**",
+                "**/*.kotlin_builtins",
+                "**/*.kotlin_metadata"
             )
         }
     }
 }
 
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.addAll(
+            "-Xno-call-assertions",
+            "-Xno-param-assertions",
+            "-Xno-receiver-assertions",
+        )
+    }
+}
+
 dependencies {}
+
+

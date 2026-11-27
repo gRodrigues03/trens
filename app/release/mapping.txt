@@ -3,8 +3,8 @@
 # min_api: 26
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 52a235e978071780de618f0c57a4ef6c8c25d25f4e1ef104332f7acb8a6e4e98
-# pg_map_hash: SHA-256 52a235e978071780de618f0c57a4ef6c8c25d25f4e1ef104332f7acb8a6e4e98
+# pg_map_id: 880fda0a1b5cb095cbc6838df1e97c3d4df7a65201946564f841efb9d83a1e27
+# pg_map_hash: SHA-256 880fda0a1b5cb095cbc6838df1e97c3d4df7a65201946564f841efb9d83a1e27
 com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
 # {"id":"sourceFile","fileName":"MainActivity.kt"}
     java.util.List stations -> a
@@ -90,47 +90,47 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     78:79:void applyStations(java.lang.String):562 -> b
     80:83:android.widget.TextView label(java.lang.String,int):394:394 -> b
     80:83:void applyStations(java.lang.String):394 -> b
-    84:115:android.widget.TextView label(java.lang.String,int):395:395 -> b
-    84:115:void applyStations(java.lang.String):395 -> b
-    116:119:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
-    116:119:void applyStations(java.lang.String):393 -> b
-    120:121:android.widget.TextView label(java.lang.String,int):393:393 -> b
-    120:121:void applyStations(java.lang.String):393 -> b
-    122:123:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
-    122:123:void applyStations(java.lang.String):397 -> b
-    124:127:void <init>():39:39 -> b
-    124:127:int kotlin.collections.CollectionsKt__IterablesKt.collectionSizeOrDefault(java.lang.Iterable,int):39 -> b
-    124:127:void applyStations(java.lang.String):565 -> b
-    128:130:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
-    128:130:void applyStations(java.lang.String):397 -> b
-    131:142:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1634:1634 -> b
-    131:142:void applyStations(java.lang.String):397 -> b
-    143:144:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
-    143:144:void applyStations(java.lang.String):397 -> b
-    145:146:void <init>():31:31 -> b
-    145:146:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():31 -> b
-    145:146:void applyStations(java.lang.String):397 -> b
+    84:106:android.widget.TextView label(java.lang.String,int):395:395 -> b
+    84:106:void applyStations(java.lang.String):395 -> b
+    107:110:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
+    107:110:void applyStations(java.lang.String):393 -> b
+    111:112:android.widget.TextView label(java.lang.String,int):393:393 -> b
+    111:112:void applyStations(java.lang.String):393 -> b
+    113:114:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
+    113:114:void applyStations(java.lang.String):397 -> b
+    115:118:void <init>():39:39 -> b
+    115:118:int kotlin.collections.CollectionsKt__IterablesKt.collectionSizeOrDefault(java.lang.Iterable,int):39 -> b
+    115:118:void applyStations(java.lang.String):565 -> b
+    119:121:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
+    119:121:void applyStations(java.lang.String):397 -> b
+    122:133:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1634:1634 -> b
+    122:133:void applyStations(java.lang.String):397 -> b
+    134:135:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
+    134:135:void applyStations(java.lang.String):397 -> b
+    136:137:void <init>():31:31 -> b
+    136:137:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():31 -> b
+    136:137:void applyStations(java.lang.String):397 -> b
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    147:150:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
-    147:150:void applyStations(java.lang.String):397 -> b
-    151:163:android.widget.TextView label(java.lang.String,int):398:398 -> b
-    151:163:void applyStations(java.lang.String):398 -> b
-    164:167:java.util.List kotlin.collections.ArraysUtilJVM.asList(java.lang.Object[]):13:13 -> b
-    164:167:java.util.List kotlin.collections.ArraysKt___ArraysJvmKt.asList(java.lang.Object[]):133 -> b
-    164:167:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOf(java.lang.Object[]):81 -> b
-    164:167:void applyStations(java.lang.String):398 -> b
-    168:170:android.widget.TextView label(java.lang.String,int):133:133 -> b
-    168:170:java.util.List kotlin.collections.ArraysKt___ArraysJvmKt.asList(java.lang.Object[]):133 -> b
-    168:170:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOf(java.lang.Object[]):81 -> b
-    168:170:void applyStations(java.lang.String):398 -> b
-    171:186:android.widget.TextView label(java.lang.String,int):398:398 -> b
-    171:186:void applyStations(java.lang.String):398 -> b
-    187:198:android.widget.TextView label(java.lang.String,int):399:399 -> b
-    187:198:void applyStations(java.lang.String):399 -> b
-    199:202:android.widget.TextView label(java.lang.String,int):401:401 -> b
-    199:202:void applyStations(java.lang.String):401 -> b
-    203:214:android.widget.TextView label(java.lang.String,int):398:398 -> b
-    203:214:void applyStations(java.lang.String):398 -> b
+    138:141:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1635:1635 -> b
+    138:141:void applyStations(java.lang.String):397 -> b
+    142:154:android.widget.TextView label(java.lang.String,int):398:398 -> b
+    142:154:void applyStations(java.lang.String):398 -> b
+    155:158:java.util.List kotlin.collections.ArraysUtilJVM.asList(java.lang.Object[]):13:13 -> b
+    155:158:java.util.List kotlin.collections.ArraysKt___ArraysJvmKt.asList(java.lang.Object[]):133 -> b
+    155:158:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOf(java.lang.Object[]):81 -> b
+    155:158:void applyStations(java.lang.String):398 -> b
+    159:161:android.widget.TextView label(java.lang.String,int):133:133 -> b
+    159:161:java.util.List kotlin.collections.ArraysKt___ArraysJvmKt.asList(java.lang.Object[]):133 -> b
+    159:161:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOf(java.lang.Object[]):81 -> b
+    159:161:void applyStations(java.lang.String):398 -> b
+    162:177:android.widget.TextView label(java.lang.String,int):398:398 -> b
+    162:177:void applyStations(java.lang.String):398 -> b
+    178:189:android.widget.TextView label(java.lang.String,int):399:399 -> b
+    178:189:void applyStations(java.lang.String):399 -> b
+    190:193:android.widget.TextView label(java.lang.String,int):401:401 -> b
+    190:193:void applyStations(java.lang.String):401 -> b
+    194:205:android.widget.TextView label(java.lang.String,int):398:398 -> b
+    194:205:void applyStations(java.lang.String):398 -> b
     1:19:android.widget.TextView label(java.lang.String,int):73:73 -> c
     1:19:java.lang.Integer color(java.lang.String):73 -> c
     20:25:android.widget.TextView label(java.lang.String,int):122:122 -> c
@@ -249,32 +249,32 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
     73:79:android.widget.TextView label(java.lang.String,int):436:436 -> i
     73:79:void refreshNext():436 -> i
-    80:103:android.widget.TextView label(java.lang.String,int):437:437 -> i
-    80:103:void refreshNext():437 -> i
-    104:113:android.widget.TextView label(java.lang.String,int):438:438 -> i
-    104:113:void refreshNext():438 -> i
-    114:118:android.widget.TextView label(java.lang.String,int):327:327 -> i
-    114:118:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
-    114:118:void refreshNext():438 -> i
-    119:123:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> i
-    119:123:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> i
-    119:123:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
-    119:123:void refreshNext():438 -> i
-    124:127:void <init>():42:42 -> i
-    124:127:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> i
-    124:127:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> i
-    124:127:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
-    124:127:void refreshNext():438 -> i
-    128:131:android.widget.TextView label(java.lang.String,int):437:437 -> i
-    128:131:void refreshNext():437 -> i
-    132:152:android.widget.TextView label(java.lang.String,int):433:433 -> i
-    132:152:void refreshNext():433 -> i
-    153:156:android.widget.TextView label(java.lang.String,int):431:431 -> i
-    153:156:void refreshNext():431 -> i
-    157:162:android.widget.TextView label(java.lang.String,int):430:430 -> i
-    157:162:void refreshNext():430 -> i
-    163:168:android.widget.TextView label(java.lang.String,int):429:429 -> i
-    163:168:void refreshNext():429 -> i
+    80:100:android.widget.TextView label(java.lang.String,int):437:437 -> i
+    80:100:void refreshNext():437 -> i
+    101:110:android.widget.TextView label(java.lang.String,int):438:438 -> i
+    101:110:void refreshNext():438 -> i
+    111:115:android.widget.TextView label(java.lang.String,int):327:327 -> i
+    111:115:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
+    111:115:void refreshNext():438 -> i
+    116:120:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> i
+    116:120:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> i
+    116:120:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
+    116:120:void refreshNext():438 -> i
+    121:124:void <init>():42:42 -> i
+    121:124:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> i
+    121:124:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> i
+    121:124:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> i
+    121:124:void refreshNext():438 -> i
+    125:128:android.widget.TextView label(java.lang.String,int):437:437 -> i
+    125:128:void refreshNext():437 -> i
+    129:149:android.widget.TextView label(java.lang.String,int):433:433 -> i
+    129:149:void refreshNext():433 -> i
+    150:153:android.widget.TextView label(java.lang.String,int):431:431 -> i
+    150:153:void refreshNext():431 -> i
+    154:159:android.widget.TextView label(java.lang.String,int):430:430 -> i
+    154:159:void refreshNext():430 -> i
+    160:165:android.widget.TextView label(java.lang.String,int):429:429 -> i
+    160:165:void refreshNext():429 -> i
     1:6:android.widget.TextView label(java.lang.String,int):445:445 -> j
     1:6:void refreshPlan():445 -> j
     7:23:android.widget.TextView label(java.lang.String,int):446:446 -> j
@@ -283,60 +283,58 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     24:39:void refreshPlan():447 -> j
     40:52:android.widget.TextView label(java.lang.String,int):448:448 -> j
     40:52:void refreshPlan():448 -> j
-    53:76:android.widget.TextView label(java.lang.String,int):450:450 -> j
-    53:76:void refreshPlan():450 -> j
-    77:81:android.widget.TextView label(java.lang.String,int):451:451 -> j
-    77:81:void refreshPlan():451 -> j
-    82:83:android.widget.TextView label(java.lang.String,int):452:452 -> j
-    82:83:void refreshPlan():452 -> j
-    84:85:void <init>():31:31 -> j
-    84:85:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():31 -> j
-    84:85:void refreshPlan():452 -> j
+    53:73:android.widget.TextView label(java.lang.String,int):450:450 -> j
+    53:73:void refreshPlan():450 -> j
+    74:78:android.widget.TextView label(java.lang.String,int):451:451 -> j
+    74:78:void refreshPlan():451 -> j
+    79:80:android.widget.TextView label(java.lang.String,int):452:452 -> j
+    79:80:void refreshPlan():452 -> j
+    81:82:void <init>():31:31 -> j
+    81:82:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():31 -> j
+    81:82:void refreshPlan():452 -> j
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    86:89:android.widget.TextView label(java.lang.String,int):452:452 -> j
-    86:89:void refreshPlan():452 -> j
-    90:91:android.widget.TextView label(java.lang.String,int):453:453 -> j
-    90:91:void refreshPlan():453 -> j
-    92:93:void <init>():31:31 -> j
-    92:93:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():31 -> j
-    92:93:void refreshPlan():453 -> j
+    83:86:android.widget.TextView label(java.lang.String,int):452:452 -> j
+    83:86:void refreshPlan():452 -> j
+    87:88:android.widget.TextView label(java.lang.String,int):453:453 -> j
+    87:88:void refreshPlan():453 -> j
+    89:90:void <init>():31:31 -> j
+    89:90:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():31 -> j
+    89:90:void refreshPlan():453 -> j
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    94:97:android.widget.TextView label(java.lang.String,int):453:453 -> j
-    94:97:void refreshPlan():453 -> j
-    98:123:android.widget.TextView label(java.lang.String,int):454:454 -> j
-    98:123:void refreshPlan():454 -> j
-    124:149:android.widget.TextView label(java.lang.String,int):455:455 -> j
-    124:149:void refreshPlan():455 -> j
-    150:153:android.widget.TextView label(java.lang.String,int):456:456 -> j
-    150:153:void refreshPlan():456 -> j
-    154:156:android.widget.TextView label(java.lang.String,int):455:455 -> j
-    154:156:void refreshPlan():455 -> j
-    157:167:android.widget.TextView label(java.lang.String,int):457:457 -> j
-    157:167:void refreshPlan():457 -> j
-    168:172:android.widget.TextView label(java.lang.String,int):327:327 -> j
-    168:172:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
-    168:172:void refreshPlan():457 -> j
-    173:177:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> j
-    173:177:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> j
-    173:177:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
-    173:177:void refreshPlan():457 -> j
-    178:181:void <init>():42:42 -> j
-    178:181:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> j
-    178:181:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> j
-    178:181:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
-    178:181:void refreshPlan():457 -> j
-    182:185:android.widget.TextView label(java.lang.String,int):455:455 -> j
-    182:185:void refreshPlan():455 -> j
-    186:189:android.widget.TextView label(java.lang.String,int):454:454 -> j
-    186:189:void refreshPlan():454 -> j
-    190:194:android.widget.TextView label(java.lang.String,int):450:450 -> j
-    190:194:void refreshPlan():450 -> j
-    195:198:android.widget.TextView label(java.lang.String,int):448:448 -> j
-    195:198:void refreshPlan():448 -> j
-    199:204:android.widget.TextView label(java.lang.String,int):447:447 -> j
-    199:204:void refreshPlan():447 -> j
-    205:210:android.widget.TextView label(java.lang.String,int):446:446 -> j
-    205:210:void refreshPlan():446 -> j
+    91:94:android.widget.TextView label(java.lang.String,int):453:453 -> j
+    91:94:void refreshPlan():453 -> j
+    95:120:android.widget.TextView label(java.lang.String,int):454:454 -> j
+    95:120:void refreshPlan():454 -> j
+    121:146:android.widget.TextView label(java.lang.String,int):455:455 -> j
+    121:146:void refreshPlan():455 -> j
+    147:150:android.widget.TextView label(java.lang.String,int):456:456 -> j
+    147:150:void refreshPlan():456 -> j
+    151:161:android.widget.TextView label(java.lang.String,int):457:457 -> j
+    151:161:void refreshPlan():457 -> j
+    162:166:android.widget.TextView label(java.lang.String,int):327:327 -> j
+    162:166:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
+    162:166:void refreshPlan():457 -> j
+    167:171:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> j
+    167:171:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> j
+    167:171:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
+    167:171:void refreshPlan():457 -> j
+    172:175:void <init>():42:42 -> j
+    172:175:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> j
+    172:175:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> j
+    172:175:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> j
+    172:175:void refreshPlan():457 -> j
+    176:179:android.widget.TextView label(java.lang.String,int):455:455 -> j
+    176:179:void refreshPlan():455 -> j
+    180:183:android.widget.TextView label(java.lang.String,int):454:454 -> j
+    180:183:void refreshPlan():454 -> j
+    184:188:android.widget.TextView label(java.lang.String,int):450:450 -> j
+    184:188:void refreshPlan():450 -> j
+    189:192:android.widget.TextView label(java.lang.String,int):448:448 -> j
+    189:192:void refreshPlan():448 -> j
+    193:198:android.widget.TextView label(java.lang.String,int):447:447 -> j
+    193:198:void refreshPlan():447 -> j
+    199:204:android.widget.TextView label(java.lang.String,int):446:446 -> j
+    199:204:void refreshPlan():446 -> j
     1:5:android.widget.TextView label(java.lang.String,int):159:159 -> k
     1:5:void saveSavedTrajetos():159 -> k
     6:22:android.widget.TextView label(java.lang.String,int):160:160 -> k
@@ -362,8 +360,8 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     56:77:void saveSavedTrajetos():167 -> k
     1:3:android.widget.TextView label(java.lang.String,int):366:366 -> l
     1:3:void showError(android.widget.LinearLayout,java.lang.Throwable):366 -> l
-    4:36:android.widget.TextView label(java.lang.String,int):367:367 -> l
-    4:36:void showError(android.widget.LinearLayout,java.lang.Throwable):367 -> l
+    4:33:android.widget.TextView label(java.lang.String,int):367:367 -> l
+    4:33:void showError(android.widget.LinearLayout,java.lang.Throwable):367 -> l
     1:9:android.widget.TextView label(java.lang.String,int):218:218 -> m
     1:9:void showManageDialog():218 -> m
     10:15:android.widget.TextView label(java.lang.String,int):220:220 -> m
@@ -459,18 +457,18 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     33:33:void showManageDialog$rebuildDialogItems(android.widget.LinearLayout,com.rdrgs.trens.MainActivity,android.app.AlertDialog):315 -> n
     34:34:android.widget.TextView label(java.lang.String,int):317:317 -> n
     34:34:void showManageDialog$rebuildDialogItems(android.widget.LinearLayout,com.rdrgs.trens.MainActivity,android.app.AlertDialog):317 -> n
-    1:9:android.widget.TextView label(java.lang.String,int):404:404 -> o
-    1:9:java.lang.String slug(java.lang.String):404 -> o
-    10:11:android.widget.TextView label(java.lang.String,int):405:405 -> o
-    10:11:java.lang.String slug(java.lang.String):405 -> o
-    12:18:android.widget.TextView label(java.lang.String,int):90:90 -> o
-    12:18:void kotlin.text.Regex.<init>(java.lang.String):90 -> o
-    12:18:java.lang.String slug(java.lang.String):405 -> o
-    19:20:android.widget.TextView label(java.lang.String,int):405:405 -> o
-    19:20:java.lang.String slug(java.lang.String):405 -> o
-    21:31:android.widget.TextView label(java.lang.String,int):182:182 -> o
-    21:31:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):182 -> o
-    21:31:java.lang.String slug(java.lang.String):405 -> o
+    1:6:android.widget.TextView label(java.lang.String,int):404:404 -> o
+    1:6:java.lang.String slug(java.lang.String):404 -> o
+    7:8:android.widget.TextView label(java.lang.String,int):405:405 -> o
+    7:8:java.lang.String slug(java.lang.String):405 -> o
+    9:15:android.widget.TextView label(java.lang.String,int):90:90 -> o
+    9:15:void kotlin.text.Regex.<init>(java.lang.String):90 -> o
+    9:15:java.lang.String slug(java.lang.String):405 -> o
+    16:18:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):0:0 -> o
+    16:18:java.lang.String slug(java.lang.String):405 -> o
+    19:31:android.widget.TextView label(java.lang.String,int):182:182 -> o
+    19:31:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):182 -> o
+    19:31:java.lang.String slug(java.lang.String):405 -> o
     32:48:android.widget.TextView label(java.lang.String,int):405:405 -> o
     32:48:java.lang.String slug(java.lang.String):405 -> o
     49:50:android.widget.TextView label(java.lang.String,int):406:406 -> o
@@ -501,161 +499,161 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     1:5:void onCreate(android.os.Bundle):77 -> onCreate
     6:11:android.widget.TextView label(java.lang.String,int):78:78 -> onCreate
     6:11:void onCreate(android.os.Bundle):78 -> onCreate
-    12:25:android.widget.TextView label(java.lang.String,int):80:80 -> onCreate
-    12:25:void onCreate(android.os.Bundle):80 -> onCreate
-    26:39:android.widget.TextView label(java.lang.String,int):81:81 -> onCreate
-    26:39:void onCreate(android.os.Bundle):81 -> onCreate
-    40:53:android.widget.TextView label(java.lang.String,int):82:82 -> onCreate
-    40:53:void onCreate(android.os.Bundle):82 -> onCreate
-    54:67:android.widget.TextView label(java.lang.String,int):83:83 -> onCreate
-    54:67:void onCreate(android.os.Bundle):83 -> onCreate
-    68:81:android.widget.TextView label(java.lang.String,int):84:84 -> onCreate
-    68:81:void onCreate(android.os.Bundle):84 -> onCreate
-    82:95:android.widget.TextView label(java.lang.String,int):85:85 -> onCreate
-    82:95:void onCreate(android.os.Bundle):85 -> onCreate
-    96:109:android.widget.TextView label(java.lang.String,int):86:86 -> onCreate
-    96:109:void onCreate(android.os.Bundle):86 -> onCreate
-    110:123:android.widget.TextView label(java.lang.String,int):87:87 -> onCreate
-    110:123:void onCreate(android.os.Bundle):87 -> onCreate
-    124:136:android.widget.TextView label(java.lang.String,int):88:88 -> onCreate
-    124:136:void onCreate(android.os.Bundle):88 -> onCreate
-    137:145:android.widget.TextView label(java.lang.String,int):90:90 -> onCreate
-    137:145:void onCreate(android.os.Bundle):90 -> onCreate
-    146:154:android.widget.TextView label(java.lang.String,int):91:91 -> onCreate
-    146:154:void onCreate(android.os.Bundle):91 -> onCreate
-    155:163:android.widget.TextView label(java.lang.String,int):92:92 -> onCreate
-    155:163:void onCreate(android.os.Bundle):92 -> onCreate
-    164:172:android.widget.TextView label(java.lang.String,int):93:93 -> onCreate
-    164:172:void onCreate(android.os.Bundle):93 -> onCreate
-    173:176:android.widget.TextView label(java.lang.String,int):94:94 -> onCreate
-    173:176:void onCreate(android.os.Bundle):94 -> onCreate
-    177:202:android.widget.TextView label(java.lang.String,int):96:96 -> onCreate
-    177:202:void onCreate(android.os.Bundle):96 -> onCreate
-    203:226:android.widget.TextView label(java.lang.String,int):97:97 -> onCreate
-    203:226:void onCreate(android.os.Bundle):97 -> onCreate
-    227:239:android.widget.TextView label(java.lang.String,int):98:98 -> onCreate
-    227:239:void onCreate(android.os.Bundle):98 -> onCreate
-    240:252:android.widget.TextView label(java.lang.String,int):99:99 -> onCreate
-    240:252:void onCreate(android.os.Bundle):99 -> onCreate
-    253:256:android.widget.TextView label(java.lang.String,int):101:101 -> onCreate
-    253:256:void onCreate(android.os.Bundle):101 -> onCreate
-    257:264:android.widget.TextView label(java.lang.String,int):59:59 -> onCreate
-    257:264:void setupStationField(android.widget.AutoCompleteTextView):59 -> onCreate
-    257:264:void onCreate(android.os.Bundle):101 -> onCreate
-    265:268:android.widget.TextView label(java.lang.String,int):102:102 -> onCreate
-    265:268:void onCreate(android.os.Bundle):102 -> onCreate
-    269:276:android.widget.TextView label(java.lang.String,int):59:59 -> onCreate
-    269:276:void setupStationField(android.widget.AutoCompleteTextView):59 -> onCreate
-    269:276:void onCreate(android.os.Bundle):102 -> onCreate
-    277:285:android.widget.TextView label(java.lang.String,int):104:104 -> onCreate
-    277:285:void onCreate(android.os.Bundle):104 -> onCreate
-    286:294:android.widget.TextView label(java.lang.String,int):105:105 -> onCreate
-    286:294:void onCreate(android.os.Bundle):105 -> onCreate
-    295:302:android.widget.TextView label(java.lang.String,int):106:106 -> onCreate
-    295:302:void onCreate(android.os.Bundle):106 -> onCreate
-    303:311:android.widget.TextView label(java.lang.String,int):107:107 -> onCreate
-    303:311:void onCreate(android.os.Bundle):107 -> onCreate
-    312:324:android.widget.TextView label(java.lang.String,int):108:108 -> onCreate
-    312:324:void onCreate(android.os.Bundle):108 -> onCreate
-    325:330:android.widget.TextView label(java.lang.String,int):111:111 -> onCreate
-    325:330:void onCreate(android.os.Bundle):111 -> onCreate
-    331:339:android.widget.TextView label(java.lang.String,int):112:112 -> onCreate
-    331:339:void onCreate(android.os.Bundle):112 -> onCreate
-    340:347:android.widget.TextView label(java.lang.String,int):120:120 -> onCreate
-    340:347:void onCreate(android.os.Bundle):120 -> onCreate
-    348:352:android.widget.TextView label(java.lang.String,int):141:141 -> onCreate
-    348:352:void loadSavedTrajetos():141 -> onCreate
-    348:352:void onCreate(android.os.Bundle):127 -> onCreate
-    353:364:android.widget.TextView label(java.lang.String,int):142:142 -> onCreate
-    353:364:void loadSavedTrajetos():142 -> onCreate
-    353:364:void onCreate(android.os.Bundle):127 -> onCreate
-    365:369:android.widget.TextView label(java.lang.String,int):144:144 -> onCreate
-    365:369:void loadSavedTrajetos():144 -> onCreate
-    365:369:void onCreate(android.os.Bundle):127 -> onCreate
-    370:376:android.widget.TextView label(java.lang.String,int):145:145 -> onCreate
-    370:376:void loadSavedTrajetos():145 -> onCreate
-    370:376:void onCreate(android.os.Bundle):127 -> onCreate
-    377:380:android.widget.TextView label(java.lang.String,int):146:146 -> onCreate
-    377:380:void loadSavedTrajetos():146 -> onCreate
-    377:380:void onCreate(android.os.Bundle):127 -> onCreate
-    381:382:android.widget.TextView label(java.lang.String,int):148:148 -> onCreate
-    381:382:void loadSavedTrajetos():148 -> onCreate
-    381:382:void onCreate(android.os.Bundle):127 -> onCreate
-    383:391:android.widget.TextView label(java.lang.String,int):149:149 -> onCreate
-    383:391:void loadSavedTrajetos():149 -> onCreate
-    383:391:void onCreate(android.os.Bundle):127 -> onCreate
-    392:398:android.widget.TextView label(java.lang.String,int):150:150 -> onCreate
-    392:398:void loadSavedTrajetos():150 -> onCreate
-    392:398:void onCreate(android.os.Bundle):127 -> onCreate
-    399:405:android.widget.TextView label(java.lang.String,int):151:151 -> onCreate
-    399:405:void loadSavedTrajetos():151 -> onCreate
-    399:405:void onCreate(android.os.Bundle):127 -> onCreate
-    406:408:android.widget.TextView label(java.lang.String,int):148:148 -> onCreate
-    406:408:void loadSavedTrajetos():148 -> onCreate
-    406:408:void onCreate(android.os.Bundle):127 -> onCreate
-    409:414:android.widget.TextView label(java.lang.String,int):147:147 -> onCreate
-    409:414:void loadSavedTrajetos():147 -> onCreate
-    409:414:void onCreate(android.os.Bundle):127 -> onCreate
-    415:417:android.widget.TextView label(java.lang.String,int):128:128 -> onCreate
-    415:417:void onCreate(android.os.Bundle):128 -> onCreate
-    418:429:android.widget.TextView label(java.lang.String,int):372:372 -> onCreate
-    418:429:void loadStations():372 -> onCreate
-    418:429:void onCreate(android.os.Bundle):129 -> onCreate
-    430:436:android.widget.TextView label(java.lang.String,int):374:374 -> onCreate
-    430:436:void loadStations():374 -> onCreate
-    430:436:void onCreate(android.os.Bundle):129 -> onCreate
-    437:442:android.widget.TextView label(java.lang.String,int):122:122 -> onCreate
-    437:442:java.lang.Object kotlin.ResultKt.createFailure(java.lang.Throwable):122 -> onCreate
-    437:442:void loadStations():374 -> onCreate
-    437:442:void onCreate(android.os.Bundle):129 -> onCreate
-    443:447:void <init>():32:32 -> onCreate
-    443:447:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32 -> onCreate
-    443:447:void loadStations():374 -> onCreate
-    443:447:void onCreate(android.os.Bundle):129 -> onCreate
-    448:450:android.widget.TextView label(java.lang.String,int):374:374 -> onCreate
-    448:450:void loadStations():374 -> onCreate
-    448:450:void onCreate(android.os.Bundle):129 -> onCreate
-    451:465:android.widget.TextView label(java.lang.String,int):375:375 -> onCreate
-    451:465:void loadStations():375 -> onCreate
-    451:465:void onCreate(android.os.Bundle):129 -> onCreate
-    466:489:android.widget.TextView label(java.lang.String,int):377:377 -> onCreate
-    466:489:void loadStations():377 -> onCreate
-    466:489:void onCreate(android.os.Bundle):129 -> onCreate
-    490:499:android.widget.TextView label(java.lang.String,int):378:378 -> onCreate
-    490:499:void loadStations():378 -> onCreate
-    490:499:void onCreate(android.os.Bundle):129 -> onCreate
-    500:504:android.widget.TextView label(java.lang.String,int):327:327 -> onCreate
-    500:504:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
-    500:504:void loadStations():378 -> onCreate
-    500:504:void onCreate(android.os.Bundle):129 -> onCreate
-    505:509:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> onCreate
-    505:509:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> onCreate
-    505:509:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
-    505:509:void loadStations():378 -> onCreate
-    505:509:void onCreate(android.os.Bundle):129 -> onCreate
-    510:513:void <init>():42:42 -> onCreate
-    510:513:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> onCreate
-    510:513:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> onCreate
-    510:513:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
-    510:513:void loadStations():378 -> onCreate
-    510:513:void onCreate(android.os.Bundle):129 -> onCreate
-    514:519:android.widget.TextView label(java.lang.String,int):377:377 -> onCreate
-    514:519:void loadStations():377 -> onCreate
-    514:519:void onCreate(android.os.Bundle):129 -> onCreate
-    520:525:android.widget.TextView label(java.lang.String,int):108:108 -> onCreate
-    520:525:void onCreate(android.os.Bundle):108 -> onCreate
-    526:529:android.widget.TextView label(java.lang.String,int):102:102 -> onCreate
-    526:529:void onCreate(android.os.Bundle):102 -> onCreate
-    530:533:android.widget.TextView label(java.lang.String,int):101:101 -> onCreate
-    530:533:void onCreate(android.os.Bundle):101 -> onCreate
-    534:539:android.widget.TextView label(java.lang.String,int):99:99 -> onCreate
-    534:539:void onCreate(android.os.Bundle):99 -> onCreate
-    540:545:android.widget.TextView label(java.lang.String,int):98:98 -> onCreate
-    540:545:void onCreate(android.os.Bundle):98 -> onCreate
-    546:549:android.widget.TextView label(java.lang.String,int):97:97 -> onCreate
-    546:549:void onCreate(android.os.Bundle):97 -> onCreate
-    550:553:android.widget.TextView label(java.lang.String,int):96:96 -> onCreate
-    550:553:void onCreate(android.os.Bundle):96 -> onCreate
+    12:22:android.widget.TextView label(java.lang.String,int):80:80 -> onCreate
+    12:22:void onCreate(android.os.Bundle):80 -> onCreate
+    23:33:android.widget.TextView label(java.lang.String,int):81:81 -> onCreate
+    23:33:void onCreate(android.os.Bundle):81 -> onCreate
+    34:44:android.widget.TextView label(java.lang.String,int):82:82 -> onCreate
+    34:44:void onCreate(android.os.Bundle):82 -> onCreate
+    45:55:android.widget.TextView label(java.lang.String,int):83:83 -> onCreate
+    45:55:void onCreate(android.os.Bundle):83 -> onCreate
+    56:66:android.widget.TextView label(java.lang.String,int):84:84 -> onCreate
+    56:66:void onCreate(android.os.Bundle):84 -> onCreate
+    67:77:android.widget.TextView label(java.lang.String,int):85:85 -> onCreate
+    67:77:void onCreate(android.os.Bundle):85 -> onCreate
+    78:88:android.widget.TextView label(java.lang.String,int):86:86 -> onCreate
+    78:88:void onCreate(android.os.Bundle):86 -> onCreate
+    89:99:android.widget.TextView label(java.lang.String,int):87:87 -> onCreate
+    89:99:void onCreate(android.os.Bundle):87 -> onCreate
+    100:109:android.widget.TextView label(java.lang.String,int):88:88 -> onCreate
+    100:109:void onCreate(android.os.Bundle):88 -> onCreate
+    110:118:android.widget.TextView label(java.lang.String,int):90:90 -> onCreate
+    110:118:void onCreate(android.os.Bundle):90 -> onCreate
+    119:127:android.widget.TextView label(java.lang.String,int):91:91 -> onCreate
+    119:127:void onCreate(android.os.Bundle):91 -> onCreate
+    128:136:android.widget.TextView label(java.lang.String,int):92:92 -> onCreate
+    128:136:void onCreate(android.os.Bundle):92 -> onCreate
+    137:145:android.widget.TextView label(java.lang.String,int):93:93 -> onCreate
+    137:145:void onCreate(android.os.Bundle):93 -> onCreate
+    146:149:android.widget.TextView label(java.lang.String,int):94:94 -> onCreate
+    146:149:void onCreate(android.os.Bundle):94 -> onCreate
+    150:175:android.widget.TextView label(java.lang.String,int):96:96 -> onCreate
+    150:175:void onCreate(android.os.Bundle):96 -> onCreate
+    176:199:android.widget.TextView label(java.lang.String,int):97:97 -> onCreate
+    176:199:void onCreate(android.os.Bundle):97 -> onCreate
+    200:212:android.widget.TextView label(java.lang.String,int):98:98 -> onCreate
+    200:212:void onCreate(android.os.Bundle):98 -> onCreate
+    213:225:android.widget.TextView label(java.lang.String,int):99:99 -> onCreate
+    213:225:void onCreate(android.os.Bundle):99 -> onCreate
+    226:229:android.widget.TextView label(java.lang.String,int):101:101 -> onCreate
+    226:229:void onCreate(android.os.Bundle):101 -> onCreate
+    230:237:android.widget.TextView label(java.lang.String,int):59:59 -> onCreate
+    230:237:void setupStationField(android.widget.AutoCompleteTextView):59 -> onCreate
+    230:237:void onCreate(android.os.Bundle):101 -> onCreate
+    238:241:android.widget.TextView label(java.lang.String,int):102:102 -> onCreate
+    238:241:void onCreate(android.os.Bundle):102 -> onCreate
+    242:249:android.widget.TextView label(java.lang.String,int):59:59 -> onCreate
+    242:249:void setupStationField(android.widget.AutoCompleteTextView):59 -> onCreate
+    242:249:void onCreate(android.os.Bundle):102 -> onCreate
+    250:258:android.widget.TextView label(java.lang.String,int):104:104 -> onCreate
+    250:258:void onCreate(android.os.Bundle):104 -> onCreate
+    259:267:android.widget.TextView label(java.lang.String,int):105:105 -> onCreate
+    259:267:void onCreate(android.os.Bundle):105 -> onCreate
+    268:275:android.widget.TextView label(java.lang.String,int):106:106 -> onCreate
+    268:275:void onCreate(android.os.Bundle):106 -> onCreate
+    276:284:android.widget.TextView label(java.lang.String,int):107:107 -> onCreate
+    276:284:void onCreate(android.os.Bundle):107 -> onCreate
+    285:297:android.widget.TextView label(java.lang.String,int):108:108 -> onCreate
+    285:297:void onCreate(android.os.Bundle):108 -> onCreate
+    298:303:android.widget.TextView label(java.lang.String,int):111:111 -> onCreate
+    298:303:void onCreate(android.os.Bundle):111 -> onCreate
+    304:312:android.widget.TextView label(java.lang.String,int):112:112 -> onCreate
+    304:312:void onCreate(android.os.Bundle):112 -> onCreate
+    313:320:android.widget.TextView label(java.lang.String,int):120:120 -> onCreate
+    313:320:void onCreate(android.os.Bundle):120 -> onCreate
+    321:325:android.widget.TextView label(java.lang.String,int):141:141 -> onCreate
+    321:325:void loadSavedTrajetos():141 -> onCreate
+    321:325:void onCreate(android.os.Bundle):127 -> onCreate
+    326:337:android.widget.TextView label(java.lang.String,int):142:142 -> onCreate
+    326:337:void loadSavedTrajetos():142 -> onCreate
+    326:337:void onCreate(android.os.Bundle):127 -> onCreate
+    338:342:android.widget.TextView label(java.lang.String,int):144:144 -> onCreate
+    338:342:void loadSavedTrajetos():144 -> onCreate
+    338:342:void onCreate(android.os.Bundle):127 -> onCreate
+    343:349:android.widget.TextView label(java.lang.String,int):145:145 -> onCreate
+    343:349:void loadSavedTrajetos():145 -> onCreate
+    343:349:void onCreate(android.os.Bundle):127 -> onCreate
+    350:353:android.widget.TextView label(java.lang.String,int):146:146 -> onCreate
+    350:353:void loadSavedTrajetos():146 -> onCreate
+    350:353:void onCreate(android.os.Bundle):127 -> onCreate
+    354:355:android.widget.TextView label(java.lang.String,int):148:148 -> onCreate
+    354:355:void loadSavedTrajetos():148 -> onCreate
+    354:355:void onCreate(android.os.Bundle):127 -> onCreate
+    356:361:android.widget.TextView label(java.lang.String,int):149:149 -> onCreate
+    356:361:void loadSavedTrajetos():149 -> onCreate
+    356:361:void onCreate(android.os.Bundle):127 -> onCreate
+    362:365:android.widget.TextView label(java.lang.String,int):150:150 -> onCreate
+    362:365:void loadSavedTrajetos():150 -> onCreate
+    362:365:void onCreate(android.os.Bundle):127 -> onCreate
+    366:369:android.widget.TextView label(java.lang.String,int):151:151 -> onCreate
+    366:369:void loadSavedTrajetos():151 -> onCreate
+    366:369:void onCreate(android.os.Bundle):127 -> onCreate
+    370:372:android.widget.TextView label(java.lang.String,int):148:148 -> onCreate
+    370:372:void loadSavedTrajetos():148 -> onCreate
+    370:372:void onCreate(android.os.Bundle):127 -> onCreate
+    373:378:android.widget.TextView label(java.lang.String,int):147:147 -> onCreate
+    373:378:void loadSavedTrajetos():147 -> onCreate
+    373:378:void onCreate(android.os.Bundle):127 -> onCreate
+    379:381:android.widget.TextView label(java.lang.String,int):128:128 -> onCreate
+    379:381:void onCreate(android.os.Bundle):128 -> onCreate
+    382:393:android.widget.TextView label(java.lang.String,int):372:372 -> onCreate
+    382:393:void loadStations():372 -> onCreate
+    382:393:void onCreate(android.os.Bundle):129 -> onCreate
+    394:400:android.widget.TextView label(java.lang.String,int):374:374 -> onCreate
+    394:400:void loadStations():374 -> onCreate
+    394:400:void onCreate(android.os.Bundle):129 -> onCreate
+    401:406:android.widget.TextView label(java.lang.String,int):122:122 -> onCreate
+    401:406:java.lang.Object kotlin.ResultKt.createFailure(java.lang.Throwable):122 -> onCreate
+    401:406:void loadStations():374 -> onCreate
+    401:406:void onCreate(android.os.Bundle):129 -> onCreate
+    407:411:void <init>():32:32 -> onCreate
+    407:411:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32 -> onCreate
+    407:411:void loadStations():374 -> onCreate
+    407:411:void onCreate(android.os.Bundle):129 -> onCreate
+    412:414:android.widget.TextView label(java.lang.String,int):374:374 -> onCreate
+    412:414:void loadStations():374 -> onCreate
+    412:414:void onCreate(android.os.Bundle):129 -> onCreate
+    415:429:android.widget.TextView label(java.lang.String,int):375:375 -> onCreate
+    415:429:void loadStations():375 -> onCreate
+    415:429:void onCreate(android.os.Bundle):129 -> onCreate
+    430:450:android.widget.TextView label(java.lang.String,int):377:377 -> onCreate
+    430:450:void loadStations():377 -> onCreate
+    430:450:void onCreate(android.os.Bundle):129 -> onCreate
+    451:460:android.widget.TextView label(java.lang.String,int):378:378 -> onCreate
+    451:460:void loadStations():378 -> onCreate
+    451:460:void onCreate(android.os.Bundle):129 -> onCreate
+    461:465:android.widget.TextView label(java.lang.String,int):327:327 -> onCreate
+    461:465:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
+    461:465:void loadStations():378 -> onCreate
+    461:465:void onCreate(android.os.Bundle):129 -> onCreate
+    466:470:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> onCreate
+    466:470:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> onCreate
+    466:470:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
+    466:470:void loadStations():378 -> onCreate
+    466:470:void onCreate(android.os.Bundle):129 -> onCreate
+    471:474:void <init>():42:42 -> onCreate
+    471:474:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> onCreate
+    471:474:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> onCreate
+    471:474:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):327 -> onCreate
+    471:474:void loadStations():378 -> onCreate
+    471:474:void onCreate(android.os.Bundle):129 -> onCreate
+    475:480:android.widget.TextView label(java.lang.String,int):377:377 -> onCreate
+    475:480:void loadStations():377 -> onCreate
+    475:480:void onCreate(android.os.Bundle):129 -> onCreate
+    481:486:android.widget.TextView label(java.lang.String,int):108:108 -> onCreate
+    481:486:void onCreate(android.os.Bundle):108 -> onCreate
+    487:490:android.widget.TextView label(java.lang.String,int):102:102 -> onCreate
+    487:490:void onCreate(android.os.Bundle):102 -> onCreate
+    491:494:android.widget.TextView label(java.lang.String,int):101:101 -> onCreate
+    491:494:void onCreate(android.os.Bundle):101 -> onCreate
+    495:500:android.widget.TextView label(java.lang.String,int):99:99 -> onCreate
+    495:500:void onCreate(android.os.Bundle):99 -> onCreate
+    501:506:android.widget.TextView label(java.lang.String,int):98:98 -> onCreate
+    501:506:void onCreate(android.os.Bundle):98 -> onCreate
+    507:510:android.widget.TextView label(java.lang.String,int):97:97 -> onCreate
+    507:510:void onCreate(android.os.Bundle):97 -> onCreate
+    511:514:android.widget.TextView label(java.lang.String,int):96:96 -> onCreate
+    511:514:void onCreate(android.os.Bundle):96 -> onCreate
     1:3:android.widget.TextView label(java.lang.String,int):133:133 -> onResume
     1:3:void onResume():133 -> onResume
     4:19:android.widget.TextView label(java.lang.String,int):135:135 -> onResume
@@ -673,8 +671,7 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     24:25:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():31 -> p
     24:25:com.rdrgs.trens.MainActivity$Station station(java.lang.String):410 -> p
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    26:31:android.widget.TextView label(java.lang.String,int):169:169 -> p
-    26:31:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169 -> p
+    26:31:android.widget.TextView label(java.lang.String,int):410:410 -> p
     26:31:com.rdrgs.trens.MainActivity$Station station(java.lang.String):410 -> p
     32:33:void <init>():31:31 -> p
     32:33:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():31 -> p
@@ -855,18 +852,14 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda13 -> m:
       # {"id":"com.android.tools.r8.synthesized"}
     1:6:void MainActivity$$ExternalSyntheticLambda13.<init>(byte):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    9:14:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$12(android.view.View,android.view.WindowInsets):0:0 -> onApplyWindowInsets
-    9:14:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
+    9:30:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$12(android.view.View,android.view.WindowInsets):122:122 -> onApplyWindowInsets
+    9:30:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
       # {"id":"com.android.tools.r8.synthesized"}
-    15:36:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$12(android.view.View,android.view.WindowInsets):122:122 -> onApplyWindowInsets
-    15:36:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
-    37:38:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0:0 -> onApplyWindowInsets
-    39:44:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$11(android.view.View,android.view.WindowInsets):0:0 -> onApplyWindowInsets
-    39:44:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
-    45:55:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$11(android.view.View,android.view.WindowInsets):113:113 -> onApplyWindowInsets
-    45:55:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
-    56:78:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$11(android.view.View,android.view.WindowInsets):115:115 -> onApplyWindowInsets
-    56:78:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
+    31:32:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0:0 -> onApplyWindowInsets
+    33:40:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$11(android.view.View,android.view.WindowInsets):113:113 -> onApplyWindowInsets
+    33:40:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
+    41:62:android.view.WindowInsets com.rdrgs.trens.MainActivity.onCreate$lambda$11(android.view.View,android.view.WindowInsets):115:115 -> onApplyWindowInsets
+    41:62:android.view.WindowInsets MainActivity$$ExternalSyntheticLambda13.onApplyWindowInsets(android.view.View,android.view.WindowInsets):0 -> onApplyWindowInsets
 com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda15 -> n:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
@@ -1259,6 +1252,7 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda28 -> x:
     21:26:void com.rdrgs.trens.MainActivity.showManageDialog$rebuildDialogItems$lambda$28$lambda$27$lambda$26(android.widget.EditText,com.rdrgs.trens.MainActivity$SavedTrajeto,com.rdrgs.trens.MainActivity,android.widget.LinearLayout,android.app.AlertDialog,android.content.DialogInterface,int):293:293 -> onClick
     27:30:void com.rdrgs.trens.MainActivity$SavedTrajeto.setName(java.lang.String):32:32 -> onClick
     27:30:void com.rdrgs.trens.MainActivity.showManageDialog$rebuildDialogItems$lambda$28$lambda$27$lambda$26(android.widget.EditText,com.rdrgs.trens.MainActivity$SavedTrajeto,com.rdrgs.trens.MainActivity,android.widget.LinearLayout,android.app.AlertDialog,android.content.DialogInterface,int):294 -> onClick
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     31:35:void com.rdrgs.trens.MainActivity.showManageDialog$rebuildDialogItems$lambda$28$lambda$27$lambda$26(android.widget.EditText,com.rdrgs.trens.MainActivity$SavedTrajeto,com.rdrgs.trens.MainActivity,android.widget.LinearLayout,android.app.AlertDialog,android.content.DialogInterface,int):295:295 -> onClick
     36:38:void com.rdrgs.trens.MainActivity.showManageDialog$rebuildDialogItems$lambda$28$lambda$27$lambda$26(android.widget.EditText,com.rdrgs.trens.MainActivity$SavedTrajeto,com.rdrgs.trens.MainActivity,android.widget.LinearLayout,android.app.AlertDialog,android.content.DialogInterface,int):296:296 -> onClick
     39:46:void com.rdrgs.trens.MainActivity.showManageDialog$rebuildDialogItems$lambda$28$lambda$27$lambda$26(android.widget.EditText,com.rdrgs.trens.MainActivity$SavedTrajeto,com.rdrgs.trens.MainActivity,android.widget.LinearLayout,android.app.AlertDialog,android.content.DialogInterface,int):297:297 -> onClick
@@ -1286,10 +1280,8 @@ com.rdrgs.trens.MainActivity$SavedTrajeto -> z:
     java.lang.String name -> a
     java.lang.String origin -> b
     java.lang.String dest -> c
-    7:16:void <init>(java.lang.String,java.lang.String,java.lang.String):32:32 -> <init>
-    13:18:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> equals
-    13:18:boolean equals(java.lang.Object):0 -> equals
-    19:42:boolean equals(java.lang.Object):0:0 -> equals
+    1:10:void <init>(java.lang.String,java.lang.String,java.lang.String):32:32 -> <init>
+    5:46:boolean equals(java.lang.Object):0:0 -> equals
     1:25:int hashCode():0:0 -> hashCode
     1:42:java.lang.String toString():0:0 -> toString
 com.rdrgs.trens.MainActivity$Station -> a0:
