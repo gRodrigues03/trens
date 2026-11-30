@@ -10,8 +10,8 @@ android {
         applicationId = "com.rdrgs.trens"
         minSdk = 26
         targetSdk = 37
-        versionCode = 5
-        versionName = "5"
+        versionCode = 6
+        versionName = "6"
         vectorDrawables {
             useSupportLibrary = false
         }

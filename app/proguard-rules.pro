@@ -14,3 +14,12 @@
 # Strip source file, line numbers, annotations and unused debug metadata
 -renamesourcefileattribute ''
 -keepattributes !SourceFile,!LineNumberTable,!LocalVariableTable,!LocalVariableTypeTable,!EnclosingMethod,!InnerClasses,!Signature,!RuntimeVisibleAnnotations,!RuntimeInvisibleAnnotations,!AnnotationDefault
+
+# Strip logging calls
+-assumenosideeffects class android.util.Log {
+    public static *** d(...);
+    public static *** v(...);
+    public static *** i(...);
+    public static *** w(...);
+    public static *** e(...);
+}
