@@ -3,8 +3,8 @@
 # min_api: 26
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 55c2bf18ab5ea44ef8c564c76e38c798acab347791ba225270a234ba2ad96d16
-# pg_map_hash: SHA-256 55c2bf18ab5ea44ef8c564c76e38c798acab347791ba225270a234ba2ad96d16
+# pg_map_id: a983298591191312932aa8129791040cd8ac4ca56abce4b3e75f607ab624acd1
+# pg_map_hash: SHA-256 a983298591191312932aa8129791040cd8ac4ca56abce4b3e75f607ab624acd1
 com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
 # {"id":"sourceFile","fileName":"MainActivity.kt"}
     java.util.List stations -> a
@@ -286,7 +286,7 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     120:123:void refreshNext():459 -> l
     124:132:java.lang.String str(org.json.JSONObject,java.lang.String):455:455 -> l
     124:132:void refreshNext():455 -> l
-    133:138:android.widget.TextView labelCaption(java.lang.String):75:75 -> l
+    133:138:android.widget.TextView labelCaption():75:75 -> l
     133:138:void refreshNext():455 -> l
     139:146:java.lang.String str(org.json.JSONObject,java.lang.String):455:455 -> l
     139:146:void refreshNext():455 -> l
