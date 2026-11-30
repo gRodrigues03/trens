@@ -3,7 +3,6 @@ package com.rdrgs.trens
 import android.app.Activity
 import android.app.AlertDialog
 import android.os.Bundle
-import android.view.ContextThemeWrapper
 import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.AdapterView
@@ -52,8 +51,41 @@ class MainActivity : Activity() {
     // ---------- UI helpers ----------
     private fun now(fmt: String) = SimpleDateFormat(fmt, Locale.US).format(Date())
 
-    private fun label(s: String, styleResId: Int = R.style.TextBody): TextView =
-        TextView(ContextThemeWrapper(this, styleResId)).apply { text = s }
+    private fun label(
+        s: String,
+        color: Int = 0xFFEEEEEE.toInt(),
+        size: Float = 14f,
+        bold: Boolean = false,
+        topPaddingDp: Int = 0
+    ): TextView = TextView(this).apply {
+        text = s
+        textSize = size
+        setTextColor(color)
+        if (bold) setTypeface(null, android.graphics.Typeface.BOLD)
+        if (topPaddingDp > 0) setPadding(0, (topPaddingDp * resources.displayMetrics.density).toInt(), 0, 0)
+    }
+
+    private fun labelSubheadBold(s: String): TextView = label(s, size = 15f, bold = true)
+    private fun labelSubhead(s: String): TextView = label(s, color = 0xFFAAAAAA.toInt(), size = 15f)
+    private fun labelEta(s: String): TextView = label(s, color = 0xFFFBBF24.toInt(), size = 38f, bold = true, topPaddingDp = 4)
+    private fun labelBodyItem(s: String): TextView = label(s, color = 0xFFAAAAAA.toInt(), topPaddingDp = 6)
+    private fun labelLegItem(s: String): TextView = label(s, topPaddingDp = 4)
+    private fun labelWarning(s: String): TextView = label(s, color = 0xFFFDE68A.toInt(), topPaddingDp = 4)
+    private fun labelUnavailable(s: String): TextView = label(s, color = 0xFFF87171.toInt())
+    private fun labelCaption(): TextView = label("Escolha estações válidas da lista.", color = 0xFFAAAAAA.toInt())
+
+    private fun borderlessBtn(txt: String, onClick: () -> Unit): Button =
+        Button(this, null, android.R.attr.borderlessButtonStyle).apply {
+            text = txt
+            setTextColor(0xFFAAAAAA.toInt())
+            textSize = 12f
+            minWidth = 0
+            minHeight = 0
+            val p8 = (8 * resources.displayMetrics.density).toInt()
+            val p4 = (4 * resources.displayMetrics.density).toInt()
+            setPadding(p8, p4, p8, p4)
+            setOnClickListener { onClick() }
+        }
 
     private fun setupStationField(field: AutoCompleteTextView) {
         field.onItemClickListener = AdapterView.OnItemClickListener { _, _, _, _ ->
@@ -178,8 +210,14 @@ class MainActivity : Activity() {
         btnManageTrajetos.visibility = View.VISIBLE
 
         for (item in savedTrajetos) {
-            val chip = TextView(ContextThemeWrapper(this, R.style.WidgetChip)).apply {
+            val chip = TextView(this).apply {
                 text = item.name
+                textSize = 13f
+                setTextColor(0xFFEEEEEE.toInt())
+                setBackgroundResource(R.drawable.bg_chip)
+                val p12 = (12 * resources.displayMetrics.density).toInt()
+                val p6 = (6 * resources.displayMetrics.density).toInt()
+                setPadding(p12, p6, p12, p6)
                 setOnClickListener {
                     origin.setText(item.origin, false)
                     dest.setText(item.dest, false)
@@ -204,14 +242,14 @@ class MainActivity : Activity() {
             it.origin.equals(o, ignoreCase = true) && it.dest.equals(d, ignoreCase = true)
         }
         if (existing != null) {
-            Toast.makeText(this, getString(R.string.msg_trajeto_saved), Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, "Trajeto salvo!", Toast.LENGTH_SHORT).show()
             return
         }
 
         savedTrajetos.add(SavedTrajeto(defaultName, o, d))
         saveSavedTrajetos()
         updateSavedChipsUI()
-        Toast.makeText(this, getString(R.string.msg_trajeto_saved), Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, "Trajeto salvo!", Toast.LENGTH_SHORT).show()
     }
 
     private fun showManageDialog() {
@@ -224,9 +262,9 @@ class MainActivity : Activity() {
         }
 
         val dialog = AlertDialog.Builder(this)
-            .setTitle(R.string.dialog_saved_trajetos_title)
+            .setTitle("Organizar Trajetos")
             .setView(container)
-            .setPositiveButton(R.string.btn_close, null)
+            .setPositiveButton("Fechar", null)
             .create()
 
         fun rebuildDialogItems() {
@@ -252,67 +290,51 @@ class MainActivity : Activity() {
                 row.addView(titleTv)
 
                 if (i > 0) {
-                    val btnUp = Button(ContextThemeWrapper(this, R.style.WidgetButtonBorderless)).apply {
-                        text = "▲"
-                        setOnClickListener {
-                            val temp = savedTrajetos[i]
-                            savedTrajetos[i] = savedTrajetos[i - 1]
-                            savedTrajetos[i - 1] = temp
-                            saveSavedTrajetos()
-                            updateSavedChipsUI()
-                            rebuildDialogItems()
-                        }
-                    }
-                    row.addView(btnUp)
-                }
-
-                if (i < savedTrajetos.lastIndex) {
-                    val btnDown = Button(ContextThemeWrapper(this, R.style.WidgetButtonBorderless)).apply {
-                        text = "▼"
-                        setOnClickListener {
-                            val temp = savedTrajetos[i]
-                            savedTrajetos[i] = savedTrajetos[i + 1]
-                            savedTrajetos[i + 1] = temp
-                            saveSavedTrajetos()
-                            updateSavedChipsUI()
-                            rebuildDialogItems()
-                        }
-                    }
-                    row.addView(btnDown)
-                }
-
-                val btnRename = Button(ContextThemeWrapper(this, R.style.WidgetButtonBorderless)).apply {
-                    text = "✏"
-                    setOnClickListener {
-                        val input = EditText(this@MainActivity).apply { setText(item.name) }
-                        AlertDialog.Builder(this@MainActivity)
-                            .setTitle(R.string.dialog_rename_trajeto_title)
-                            .setView(input)
-                            .setPositiveButton(R.string.btn_rename) { _, _ ->
-                                val newName = input.text.toString().trim()
-                                if (newName.isNotEmpty()) {
-                                    item.name = newName
-                                    saveSavedTrajetos()
-                                    updateSavedChipsUI()
-                                    rebuildDialogItems()
-                                }
-                            }
-                            .setNegativeButton(R.string.btn_close, null)
-                            .show()
-                    }
-                }
-                row.addView(btnRename)
-
-                val btnDelete = Button(ContextThemeWrapper(this, R.style.WidgetButtonBorderless)).apply {
-                    text = "✕"
-                    setOnClickListener {
-                        savedTrajetos.removeAt(i)
+                    row.addView(borderlessBtn("▲") {
+                        val temp = savedTrajetos[i]
+                        savedTrajetos[i] = savedTrajetos[i - 1]
+                        savedTrajetos[i - 1] = temp
                         saveSavedTrajetos()
                         updateSavedChipsUI()
                         rebuildDialogItems()
-                    }
+                    })
                 }
-                row.addView(btnDelete)
+
+                if (i < savedTrajetos.lastIndex) {
+                    row.addView(borderlessBtn("▼") {
+                        val temp = savedTrajetos[i]
+                        savedTrajetos[i] = savedTrajetos[i + 1]
+                        savedTrajetos[i + 1] = temp
+                        saveSavedTrajetos()
+                        updateSavedChipsUI()
+                        rebuildDialogItems()
+                    })
+                }
+
+                row.addView(borderlessBtn("✏") {
+                    val input = EditText(this@MainActivity).apply { setText(item.name) }
+                    AlertDialog.Builder(this@MainActivity)
+                        .setTitle("Nome do Trajeto")
+                        .setView(input)
+                        .setPositiveButton("Renomear") { _, _ ->
+                            val newName = input.text.toString().trim()
+                            if (newName.isNotEmpty()) {
+                                item.name = newName
+                                saveSavedTrajetos()
+                                updateSavedChipsUI()
+                                rebuildDialogItems()
+                            }
+                        }
+                        .setNegativeButton("Fechar", null)
+                        .show()
+                })
+
+                row.addView(borderlessBtn("✕") {
+                    savedTrajetos.removeAt(i)
+                    saveSavedTrajetos()
+                    updateSavedChipsUI()
+                    rebuildDialogItems()
+                })
 
                 container.addView(row)
             }
@@ -364,7 +386,7 @@ class MainActivity : Activity() {
 
     private fun showError(box: LinearLayout, e: Throwable) {
         box.removeAllViews()
-        box.addView(label(getString(R.string.error_prefix, e.message.orEmpty()), R.style.TextUnavailable))
+        box.addView(labelUnavailable("Erro: ${e.message.orEmpty()}"))
     }
 
     // ---------- stations (fetched once, cached forever) ----------
@@ -374,7 +396,7 @@ class MainActivity : Activity() {
             runCatching { applyStations(cached) }.onSuccess { return }
             prefs.edit().remove("stations").apply() // corrupted cache: fetch again
         }
-        nextBox.addView(label(getString(R.string.loading_stations), R.style.TextBody))
+        nextBox.addView(label("Carregando estações…"))
         bg({
             val (code, txt) = http("$BASE/stations")
             if (code !in 200..299) error("HTTP $code")
@@ -430,11 +452,11 @@ class MainActivity : Activity() {
         val d = station(dest.text.toString())
         nextBox.removeAllViews()
         if (o == null || d == null) {
-            nextBox.addView(label("Escolha estações válidas da lista.", R.style.TextCaption))
+            nextBox.addView(labelCaption())
             return
         }
         prefs.edit().putString("o", o.name).putString("d", d.name).apply()
-        nextBox.addView(label(getString(R.string.searching), R.style.TextBody))
+        nextBox.addView(label("Buscando…"))
         bg({ api("/trips/next?originId=${o.id}&destinationId=${d.id}") }) { r ->
             if (my != nextSeq) return@bg
             r.onSuccess { renderNext(it) }.onFailure { showError(nextBox, it) }
@@ -447,7 +469,7 @@ class MainActivity : Activity() {
         val d = station(dest.text.toString())
         planBox.removeAllViews()
         if (o == null || d == null) return
-        planBox.addView(label(getString(R.string.searching), R.style.TextBody))
+        planBox.addView(label("Buscando…"))
         val body = JSONObject()
             .put("originSlug", o.slug)
             .put("destinationSlug", d.slug)
@@ -464,15 +486,15 @@ class MainActivity : Activity() {
     private fun renderNext(j: JSONObject) {
         nextBox.removeAllViews()
         if (j.has("error")) { // e.g. NO_SERVICE
-            nextBox.addView(label(j.str("message") ?: "Sem dados em tempo real no momento.", R.style.TextUnavailable))
+            nextBox.addView(labelUnavailable(j.str("message") ?: "Sem dados em tempo real no momento."))
             return
         }
         val deps = j.optJSONArray("departures")
         if (j.optBoolean("noService") || deps == null || deps.length() == 0) {
-            nextBox.addView(label(getString(R.string.no_trains_scheduled), R.style.TextUnavailable))
+            nextBox.addView(labelUnavailable("Sem trens previstos no momento."))
             return
         }
-        val lineHeader = label("${j.str("lineName")} → ${j.str("directionLabel")}", R.style.TextSubheadBold).apply {
+        val lineHeader = labelSubheadBold("${j.str("lineName")} → ${j.str("directionLabel")}").apply {
             color(j.str("lineColor"))?.let { setTextColor(it) }
         }
         nextBox.addView(lineHeader)
@@ -492,18 +514,28 @@ class MainActivity : Activity() {
                 if (conf == "live") "ao vivo" else conf
             ).joinToString(" · ")
             if (i == 0) {
-                nextBox.addView(label(eta, R.style.TextEta))
-                nextBox.addView(label(parts, R.style.TextSubhead))
+                nextBox.addView(labelEta(eta))
+                nextBox.addView(labelSubhead(parts))
             } else {
-                nextBox.addView(label("$eta · $parts", R.style.TextBodyItem))
+                nextBox.addView(labelBodyItem("$eta · $parts"))
             }
         }
         val t = j.opt("transferStation")
         if (t != null && t != JSONObject.NULL) {
             val name = if (t is JSONObject) t.optString("name", t.toString()) else t.toString()
             val next = j.str("nextLineName")?.let { " → linha $it" }.orEmpty()
-            val transferBox = TextView(ContextThemeWrapper(this, R.style.TransferBox)).apply {
-                text = getString(R.string.transfer_at, name, next)
+            val p10 = (10 * resources.displayMetrics.density).toInt()
+            val transferBox = TextView(this).apply {
+                text = "Baldeação em $name$next"
+                textSize = 14f
+                setTextColor(0xFFEEEEEE.toInt())
+                setTypeface(null, android.graphics.Typeface.BOLD)
+                setBackgroundResource(R.drawable.bg_transfer_box)
+                setPadding(p10, p10, p10, p10)
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { topMargin = p10 }
             }
             nextBox.addView(transferBox)
         }
@@ -512,12 +544,12 @@ class MainActivity : Activity() {
     private fun renderPlan(j: JSONObject) {
         planBox.removeAllViews()
         if (j.has("error")) {
-            planBox.addView(label(j.str("message") ?: j.optString("error"), R.style.TextUnavailable))
+            planBox.addView(labelUnavailable(j.str("message") ?: j.optString("error")))
             return
         }
         val opts = j.optJSONArray("options")
         if (opts == null || opts.length() == 0) {
-            planBox.addView(label(getString(R.string.no_trips_found), R.style.TextBody))
+            planBox.addView(label("Nenhuma viagem encontrada."))
             return
         }
         for (i in 0 until opts.length()) {
@@ -538,7 +570,7 @@ class MainActivity : Activity() {
                         "${l.getJSONObject("fromStation").getString("name")} ${l.getString("departureTime")} → " +
                         "${l.getJSONObject("toStation").getString("name")} ${l.getString("arrivalTime")} · " +
                         "${l.getInt("stopsCount")} paradas"
-                legsBox.addView(label(txt, R.style.TextLegItem).apply {
+                legsBox.addView(labelLegItem(txt).apply {
                     color(line.getString("color"))?.let { setTextColor(it) }
                 })
             }
@@ -547,7 +579,7 @@ class MainActivity : Activity() {
             }
             x.optJSONArray("warnings")?.let { w ->
                 for (n in 0 until w.length()) {
-                    warningsBox.addView(label("⚠ " + w.optString(n), R.style.TextWarning))
+                    warningsBox.addView(labelWarning("⚠ " + w.optString(n)))
                 }
             }
             planBox.addView(card)

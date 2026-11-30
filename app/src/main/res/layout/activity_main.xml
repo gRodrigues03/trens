@@ -3,7 +3,7 @@
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/black"
+    android:background="@android:color/black"
     android:orientation="vertical">
 
     <!-- App Header Bar -->
@@ -13,8 +13,8 @@
         android:fontFamily="serif-monospace"
         android:paddingHorizontal="4dp"
         android:paddingBottom="12dp"
-        android:text="@string/app_name"
-        android:textColor="@color/text_primary"
+        android:text="trens"
+        android:textColor="#EEEEEE"
         android:textSize="22sp"
         android:textStyle="normal" />
 
@@ -25,17 +25,18 @@
         android:overScrollMode="never">
 
         <LinearLayout
-            android:id="@+id/content"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
             <!-- Station Selection Card -->
             <LinearLayout
-                style="@style/WidgetCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical">
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -51,25 +52,35 @@
                         android:letterSpacing="0.05"
                         android:text="Trajeto"
                         android:textAllCaps="true"
-                        android:textColor="@color/text_secondary"
+                        android:textColor="#AAAAAA"
                         android:textSize="12sp"
                         android:textStyle="bold" />
 
                     <Button
                         android:id="@+id/btnSaveTrajeto"
-                        style="@style/WidgetButtonBorderless"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="@string/btn_save_trajeto"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="4dp"
+                        android:text="★ Salvar"
+                        android:textColor="#AAAAAA"
                         android:textSize="12sp" />
 
                     <Button
                         android:id="@+id/btnManageTrajetos"
-                        style="@style/WidgetButtonBorderless"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="4dp"
-                        android:text="@string/btn_manage_trajetos"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp"
+                        android:paddingHorizontal="8dp"
+                        android:paddingVertical="4dp"
+                        android:text="Organizar"
+                        android:textColor="#AAAAAA"
                         android:textSize="12sp"
                         android:visibility="gone" />
                 </LinearLayout>
@@ -88,24 +99,45 @@
 
                         <AutoCompleteTextView
                             android:id="@+id/origin"
-                            style="@style/StationField"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
                             android:layout_marginBottom="8dp"
-                            android:hint="@string/origin_hint" />
+                            android:background="@drawable/bg_chip"
+                            android:completionThreshold="1"
+                            android:hint="Origem"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="10dp"
+                            android:selectAllOnFocus="true"
+                            android:singleLine="true"
+                            android:textColor="#EEEEEE"
+                            android:textColorHint="#AAAAAA"
+                            android:textSize="15sp" />
 
                         <AutoCompleteTextView
                             android:id="@+id/dest"
-                            style="@style/StationField"
-                            android:hint="@string/destination_hint" />
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_chip"
+                            android:completionThreshold="1"
+                            android:hint="Destino"
+                            android:paddingHorizontal="12dp"
+                            android:paddingVertical="10dp"
+                            android:selectAllOnFocus="true"
+                            android:singleLine="true"
+                            android:textColor="#EEEEEE"
+                            android:textColorHint="#AAAAAA"
+                            android:textSize="15sp" />
                     </LinearLayout>
 
                     <Button
                         android:id="@+id/btnInvert"
-                        style="@style/WidgetButtonSecondary"
                         android:layout_width="44dp"
                         android:layout_height="44dp"
                         android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_chip"
                         android:padding="0dp"
                         android:text="⇅"
+                        android:textColor="#EEEEEE"
                         android:textSize="18sp" />
                 </LinearLayout>
 
@@ -137,97 +169,102 @@
                 android:orientation="horizontal">
 
                 <TextView
-                    style="@style/SectionHeader"
                     android:layout_width="0dp"
-                    android:layout_marginTop="0dp"
-                    android:layout_marginBottom="0dp"
+                    android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="@string/next_train_header" />
+                    android:text="Próximo trem"
+                    android:textColor="#EEEEEE"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
 
                 <Button
                     android:id="@+id/btnRefresh"
-                    style="@style/WidgetButtonBorderless"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="4dp"
                     android:text="↻ Atualizar"
+                    android:textColor="#AAAAAA"
                     android:textSize="13sp" />
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/nextBox"
-                style="@style/WidgetCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical" />
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp" />
 
             <!-- Plan Trip Section -->
             <TextView
-                style="@style/SectionHeader.PlanTrip"
-                android:text="@string/plan_trip_header" />
-
-            <LinearLayout
-                style="@style/WidgetCard"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical">
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:text="Planejar viagem"
+                android:textColor="#EEEEEE"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_card"
+                android:orientation="vertical"
+                android:padding="16dp">
 
                 <LinearLayout
-                    android:id="@+id/dateTime"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:baselineAligned="false"
                     android:orientation="horizontal">
 
-                    <LinearLayout
+                    <EditText
+                        android:id="@+id/date"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginEnd="4dp"
                         android:layout_weight="1"
-                        android:orientation="vertical">
+                        android:background="@drawable/bg_chip"
+                        android:hint="Data (AAAA-MM-DD)"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="10dp"
+                        android:singleLine="true"
+                        android:textColor="#EEEEEE"
+                        android:textColorHint="#AAAAAA"
+                        android:textSize="15sp" />
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginBottom="4dp"
-                            android:text="Data"
-                            android:textColor="@color/text_secondary"
-                            android:textSize="12sp" />
-
-                        <EditText
-                            android:id="@+id/date"
-                            style="@style/WidgetInput"
-                            android:hint="@string/date_hint" />
-                    </LinearLayout>
-
-                    <LinearLayout
+                    <EditText
+                        android:id="@+id/time"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="4dp"
                         android:layout_weight="1"
-                        android:orientation="vertical">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginBottom="4dp"
-                            android:text="Hora"
-                            android:textColor="@color/text_secondary"
-                            android:textSize="12sp" />
-
-                        <EditText
-                            android:id="@+id/time"
-                            style="@style/WidgetInput"
-                            android:hint="@string/time_hint" />
-                    </LinearLayout>
+                        android:background="@drawable/bg_chip"
+                        android:hint="Hora (HH:MM)"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="10dp"
+                        android:singleLine="true"
+                        android:textColor="#EEEEEE"
+                        android:textColorHint="#AAAAAA"
+                        android:textSize="15sp" />
                 </LinearLayout>
 
                 <Button
                     android:id="@+id/btnPlan"
-                    style="@style/WidgetButtonPrimary"
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
                     android:layout_marginTop="12dp"
-                    android:text="Buscar plano" />
+                    android:background="@drawable/bg_btn_primary"
+                    android:text="Buscar plano"
+                    android:textColor="#121212"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
             </LinearLayout>
 
             <LinearLayout
@@ -240,9 +277,9 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:orientation="vertical"
                 android:paddingTop="8dp"
-                android:paddingBottom="26dp"
-                android:orientation="vertical">
+                android:paddingBottom="26dp">
 
                 <TextView
                     android:layout_width="match_parent"
@@ -250,7 +287,7 @@
                     android:fontFamily="serif-monospace"
                     android:text="rdrgs"
                     android:textAlignment="center"
-                    android:textColor="@color/text_primary"
+                    android:textColor="#EEEEEE"
                     android:textSize="20sp" />
 
                 <TextView
@@ -259,7 +296,7 @@
                     android:fontFamily="sans-serif-light"
                     android:text="Gabriel Rodrigues"
                     android:textAlignment="center"
-                    android:textColor="@color/text_secondary"
+                    android:textColor="#AAAAAA"
                     android:textSize="12sp" />
             </LinearLayout>
 
