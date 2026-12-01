@@ -427,7 +427,7 @@ class MainActivity : Activity() {
         val norm = Normalizer.normalize(s, Normalizer.Form.NFD)
         val sb = StringBuilder(norm.length)
         var lastWasDash = true
-        for (i in 0 until norm.length) {
+        for (i in norm.indices) {
             val ch = norm[i]
             if (ch.code in 0x0300..0x036F) continue
             val c = ch.lowercaseChar()
