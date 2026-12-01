@@ -3,8 +3,8 @@
 # min_api: 26
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: a983298591191312932aa8129791040cd8ac4ca56abce4b3e75f607ab624acd1
-# pg_map_hash: SHA-256 a983298591191312932aa8129791040cd8ac4ca56abce4b3e75f607ab624acd1
+# pg_map_id: d9ed57efaad426b6f4f51f521f08f4bf4daf1ca2201c25b8048ac6289e2b32b0
+# pg_map_hash: SHA-256 d9ed57efaad426b6f4f51f521f08f4bf4daf1ca2201c25b8048ac6289e2b32b0
 com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
 # {"id":"sourceFile","fileName":"MainActivity.kt"}
     java.util.List stations -> a
@@ -70,27 +70,27 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     26:30:void applyStations(java.lang.String):415 -> b
     31:44:void <init>():39:39 -> b
     31:44:int kotlin.collections.CollectionsKt__IterablesKt.collectionSizeOrDefault(java.lang.Iterable,int):39 -> b
-    31:44:void applyStations(java.lang.String):593 -> b
+    31:44:void applyStations(java.lang.String):617 -> b
     45:47:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
     45:47:void applyStations(java.lang.String):415 -> b
     48:54:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1634:1634 -> b
     48:54:void applyStations(java.lang.String):415 -> b
     55:58:void <init>():45:45 -> b
     55:58:boolean kotlin.ranges.IntProgressionIterator.hasNext():45 -> b
-    55:58:void applyStations(java.lang.String):594 -> b
+    55:58:void applyStations(java.lang.String):618 -> b
     59:60:void <init>():48:48 -> b
     59:60:int kotlin.ranges.IntProgressionIterator.nextInt():48 -> b
-    59:60:void applyStations(java.lang.String):594 -> b
+    59:60:void applyStations(java.lang.String):618 -> b
     61:66:void <init>():49:49 -> b
     61:66:int kotlin.ranges.IntProgressionIterator.nextInt():49 -> b
-    61:66:void applyStations(java.lang.String):594 -> b
+    61:66:void applyStations(java.lang.String):618 -> b
     67:69:int kotlin.ranges.IntProgressionIterator.nextInt():51:51 -> b
-    67:69:void applyStations(java.lang.String):594 -> b
+    67:69:void applyStations(java.lang.String):618 -> b
     70:77:int kotlin.ranges.IntProgressionIterator.nextInt():50:50 -> b
-    70:77:void applyStations(java.lang.String):594 -> b
+    70:77:void applyStations(java.lang.String):618 -> b
     78:79:android.widget.TextView label$default(com.rdrgs.trens.MainActivity,java.lang.String,int,float,boolean,int,int,java.lang.Object):54:54 -> b
     78:79:int kotlin.ranges.IntProgressionIterator.nextInt():54 -> b
-    78:79:void applyStations(java.lang.String):594 -> b
+    78:79:void applyStations(java.lang.String):618 -> b
     80:83:java.lang.String str(org.json.JSONObject,java.lang.String):416:416 -> b
     80:83:void applyStations(java.lang.String):416 -> b
     84:106:java.lang.String str(org.json.JSONObject,java.lang.String):417:417 -> b
@@ -103,7 +103,7 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     113:114:void applyStations(java.lang.String):419 -> b
     115:118:void <init>():39:39 -> b
     115:118:int kotlin.collections.CollectionsKt__IterablesKt.collectionSizeOrDefault(java.lang.Iterable,int):39 -> b
-    115:118:void applyStations(java.lang.String):597 -> b
+    115:118:void applyStations(java.lang.String):621 -> b
     119:121:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1563:1563 -> b
     119:121:void applyStations(java.lang.String):419 -> b
     122:133:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):1634:1634 -> b
@@ -232,130 +232,130 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/rdrgs/trens/MainActivity;Ljava/lang/String;III)Landroid/widget/TextView;"}
     7:11:android.widget.TextView labelUnavailable(java.lang.String):74:74 -> i
     1:17:java.lang.String now(java.lang.String):52:52 -> j
-    1:14:java.lang.String str(org.json.JSONObject,java.lang.String):443:443 -> k
-    1:14:void refreshAll():443 -> k
-    15:27:java.lang.String str(org.json.JSONObject,java.lang.String):444:444 -> k
-    15:27:void refreshAll():444 -> k
-    28:30:java.lang.String str(org.json.JSONObject,java.lang.String):445:445 -> k
-    28:30:void refreshAll():445 -> k
-    31:34:java.lang.String str(org.json.JSONObject,java.lang.String):446:446 -> k
-    31:34:void refreshAll():446 -> k
-    35:40:java.lang.String str(org.json.JSONObject,java.lang.String):444:444 -> k
-    35:40:void refreshAll():444 -> k
-    41:46:java.lang.String str(org.json.JSONObject,java.lang.String):443:443 -> k
-    41:46:void refreshAll():443 -> k
-    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):450:450 -> l
-    1:6:void refreshNext():450 -> l
-    7:23:java.lang.String str(org.json.JSONObject,java.lang.String):451:451 -> l
-    7:23:void refreshNext():451 -> l
-    24:39:java.lang.String str(org.json.JSONObject,java.lang.String):452:452 -> l
-    24:39:void refreshNext():452 -> l
-    40:53:java.lang.String str(org.json.JSONObject,java.lang.String):453:453 -> l
-    40:53:void refreshNext():453 -> l
-    54:63:java.lang.String str(org.json.JSONObject,java.lang.String):458:458 -> l
-    54:63:void refreshNext():458 -> l
+    1:14:java.lang.String str(org.json.JSONObject,java.lang.String):459:459 -> k
+    1:14:void refreshAll():459 -> k
+    15:27:java.lang.String str(org.json.JSONObject,java.lang.String):460:460 -> k
+    15:27:void refreshAll():460 -> k
+    28:30:java.lang.String str(org.json.JSONObject,java.lang.String):461:461 -> k
+    28:30:void refreshAll():461 -> k
+    31:34:java.lang.String str(org.json.JSONObject,java.lang.String):462:462 -> k
+    31:34:void refreshAll():462 -> k
+    35:40:java.lang.String str(org.json.JSONObject,java.lang.String):460:460 -> k
+    35:40:void refreshAll():460 -> k
+    41:46:java.lang.String str(org.json.JSONObject,java.lang.String):459:459 -> k
+    41:46:void refreshAll():459 -> k
+    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):466:466 -> l
+    1:6:void refreshNext():466 -> l
+    7:23:java.lang.String str(org.json.JSONObject,java.lang.String):467:467 -> l
+    7:23:void refreshNext():467 -> l
+    24:39:java.lang.String str(org.json.JSONObject,java.lang.String):468:468 -> l
+    24:39:void refreshNext():468 -> l
+    40:53:java.lang.String str(org.json.JSONObject,java.lang.String):469:469 -> l
+    40:53:void refreshNext():469 -> l
+    54:63:java.lang.String str(org.json.JSONObject,java.lang.String):474:474 -> l
+    54:63:void refreshNext():474 -> l
     64:65:void <init>():30:30 -> l
     64:65:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():30 -> l
-    64:65:void refreshNext():458 -> l
+    64:65:void refreshNext():474 -> l
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    66:71:java.lang.String str(org.json.JSONObject,java.lang.String):458:458 -> l
-    66:71:void refreshNext():458 -> l
+    66:71:java.lang.String str(org.json.JSONObject,java.lang.String):474:474 -> l
+    66:71:void refreshNext():474 -> l
     72:73:void <init>():30:30 -> l
     72:73:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():30 -> l
-    72:73:void refreshNext():458 -> l
+    72:73:void refreshNext():474 -> l
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    74:80:java.lang.String str(org.json.JSONObject,java.lang.String):458:458 -> l
-    74:80:void refreshNext():458 -> l
-    81:95:java.lang.String str(org.json.JSONObject,java.lang.String):459:459 -> l
-    81:95:void refreshNext():459 -> l
-    96:105:java.lang.String str(org.json.JSONObject,java.lang.String):460:460 -> l
-    96:105:void refreshNext():460 -> l
+    74:80:java.lang.String str(org.json.JSONObject,java.lang.String):474:474 -> l
+    74:80:void refreshNext():474 -> l
+    81:95:java.lang.String str(org.json.JSONObject,java.lang.String):475:475 -> l
+    81:95:void refreshNext():475 -> l
+    96:105:java.lang.String str(org.json.JSONObject,java.lang.String):476:476 -> l
+    96:105:void refreshNext():476 -> l
     106:110:java.lang.String str(org.json.JSONObject,java.lang.String):349:349 -> l
     106:110:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> l
-    106:110:void refreshNext():460 -> l
+    106:110:void refreshNext():476 -> l
     111:115:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> l
     111:115:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> l
     111:115:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> l
-    111:115:void refreshNext():460 -> l
+    111:115:void refreshNext():476 -> l
     116:119:void <init>():42:42 -> l
     116:119:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> l
     116:119:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> l
     116:119:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> l
-    116:119:void refreshNext():460 -> l
-    120:123:java.lang.String str(org.json.JSONObject,java.lang.String):459:459 -> l
-    120:123:void refreshNext():459 -> l
-    124:132:java.lang.String str(org.json.JSONObject,java.lang.String):455:455 -> l
-    124:132:void refreshNext():455 -> l
+    116:119:void refreshNext():476 -> l
+    120:123:java.lang.String str(org.json.JSONObject,java.lang.String):475:475 -> l
+    120:123:void refreshNext():475 -> l
+    124:132:java.lang.String str(org.json.JSONObject,java.lang.String):471:471 -> l
+    124:132:void refreshNext():471 -> l
     133:138:android.widget.TextView labelCaption():75:75 -> l
-    133:138:void refreshNext():455 -> l
-    139:146:java.lang.String str(org.json.JSONObject,java.lang.String):455:455 -> l
-    139:146:void refreshNext():455 -> l
-    147:150:java.lang.String str(org.json.JSONObject,java.lang.String):453:453 -> l
-    147:150:void refreshNext():453 -> l
-    151:156:java.lang.String str(org.json.JSONObject,java.lang.String):452:452 -> l
-    151:156:void refreshNext():452 -> l
-    157:162:java.lang.String str(org.json.JSONObject,java.lang.String):451:451 -> l
-    157:162:void refreshNext():451 -> l
-    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):467:467 -> m
-    1:6:void refreshPlan():467 -> m
-    7:23:java.lang.String str(org.json.JSONObject,java.lang.String):468:468 -> m
-    7:23:void refreshPlan():468 -> m
-    24:39:java.lang.String str(org.json.JSONObject,java.lang.String):469:469 -> m
-    24:39:void refreshPlan():469 -> m
-    40:52:java.lang.String str(org.json.JSONObject,java.lang.String):470:470 -> m
-    40:52:void refreshPlan():470 -> m
-    53:68:java.lang.String str(org.json.JSONObject,java.lang.String):472:472 -> m
-    53:68:void refreshPlan():472 -> m
-    69:73:java.lang.String str(org.json.JSONObject,java.lang.String):473:473 -> m
-    69:73:void refreshPlan():473 -> m
-    74:75:java.lang.String str(org.json.JSONObject,java.lang.String):474:474 -> m
-    74:75:void refreshPlan():474 -> m
+    133:138:void refreshNext():471 -> l
+    139:146:java.lang.String str(org.json.JSONObject,java.lang.String):471:471 -> l
+    139:146:void refreshNext():471 -> l
+    147:150:java.lang.String str(org.json.JSONObject,java.lang.String):469:469 -> l
+    147:150:void refreshNext():469 -> l
+    151:156:java.lang.String str(org.json.JSONObject,java.lang.String):468:468 -> l
+    151:156:void refreshNext():468 -> l
+    157:162:java.lang.String str(org.json.JSONObject,java.lang.String):467:467 -> l
+    157:162:void refreshNext():467 -> l
+    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):483:483 -> m
+    1:6:void refreshPlan():483 -> m
+    7:23:java.lang.String str(org.json.JSONObject,java.lang.String):484:484 -> m
+    7:23:void refreshPlan():484 -> m
+    24:39:java.lang.String str(org.json.JSONObject,java.lang.String):485:485 -> m
+    24:39:void refreshPlan():485 -> m
+    40:52:java.lang.String str(org.json.JSONObject,java.lang.String):486:486 -> m
+    40:52:void refreshPlan():486 -> m
+    53:68:java.lang.String str(org.json.JSONObject,java.lang.String):488:488 -> m
+    53:68:void refreshPlan():488 -> m
+    69:73:java.lang.String str(org.json.JSONObject,java.lang.String):489:489 -> m
+    69:73:void refreshPlan():489 -> m
+    74:75:java.lang.String str(org.json.JSONObject,java.lang.String):490:490 -> m
+    74:75:void refreshPlan():490 -> m
     76:77:void <init>():30:30 -> m
     76:77:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():30 -> m
-    76:77:void refreshPlan():474 -> m
+    76:77:void refreshPlan():490 -> m
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    78:81:java.lang.String str(org.json.JSONObject,java.lang.String):474:474 -> m
-    78:81:void refreshPlan():474 -> m
-    82:83:java.lang.String str(org.json.JSONObject,java.lang.String):475:475 -> m
-    82:83:void refreshPlan():475 -> m
+    78:81:java.lang.String str(org.json.JSONObject,java.lang.String):490:490 -> m
+    78:81:void refreshPlan():490 -> m
+    82:83:java.lang.String str(org.json.JSONObject,java.lang.String):491:491 -> m
+    82:83:void refreshPlan():491 -> m
     84:85:void <init>():30:30 -> m
     84:85:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():30 -> m
-    84:85:void refreshPlan():475 -> m
+    84:85:void refreshPlan():491 -> m
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    86:89:java.lang.String str(org.json.JSONObject,java.lang.String):475:475 -> m
-    86:89:void refreshPlan():475 -> m
-    90:115:java.lang.String str(org.json.JSONObject,java.lang.String):476:476 -> m
-    90:115:void refreshPlan():476 -> m
-    116:141:java.lang.String str(org.json.JSONObject,java.lang.String):477:477 -> m
-    116:141:void refreshPlan():477 -> m
-    142:145:java.lang.String str(org.json.JSONObject,java.lang.String):478:478 -> m
-    142:145:void refreshPlan():478 -> m
-    146:155:java.lang.String str(org.json.JSONObject,java.lang.String):479:479 -> m
-    146:155:void refreshPlan():479 -> m
+    86:89:java.lang.String str(org.json.JSONObject,java.lang.String):491:491 -> m
+    86:89:void refreshPlan():491 -> m
+    90:115:java.lang.String str(org.json.JSONObject,java.lang.String):492:492 -> m
+    90:115:void refreshPlan():492 -> m
+    116:141:java.lang.String str(org.json.JSONObject,java.lang.String):493:493 -> m
+    116:141:void refreshPlan():493 -> m
+    142:145:java.lang.String str(org.json.JSONObject,java.lang.String):494:494 -> m
+    142:145:void refreshPlan():494 -> m
+    146:155:java.lang.String str(org.json.JSONObject,java.lang.String):495:495 -> m
+    146:155:void refreshPlan():495 -> m
     156:160:java.lang.String str(org.json.JSONObject,java.lang.String):349:349 -> m
     156:160:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> m
-    156:160:void refreshPlan():479 -> m
+    156:160:void refreshPlan():495 -> m
     161:165:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):28:28 -> m
     161:165:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> m
     161:165:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> m
-    161:165:void refreshPlan():479 -> m
+    161:165:void refreshPlan():495 -> m
     166:169:void <init>():42:42 -> m
     166:169:java.lang.Thread kotlin.concurrent.ThreadsKt.thread(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0):42 -> m
     166:169:java.lang.Thread kotlin.concurrent.ThreadsKt.thread$default(boolean,boolean,java.lang.ClassLoader,java.lang.String,int,kotlin.jvm.functions.Function0,int,java.lang.Object):20 -> m
     166:169:void bg(kotlin.jvm.functions.Function0,kotlin.jvm.functions.Function1):349 -> m
-    166:169:void refreshPlan():479 -> m
-    170:173:java.lang.String str(org.json.JSONObject,java.lang.String):477:477 -> m
-    170:173:void refreshPlan():477 -> m
-    174:177:java.lang.String str(org.json.JSONObject,java.lang.String):476:476 -> m
-    174:177:void refreshPlan():476 -> m
-    178:182:java.lang.String str(org.json.JSONObject,java.lang.String):472:472 -> m
-    178:182:void refreshPlan():472 -> m
-    183:186:java.lang.String str(org.json.JSONObject,java.lang.String):470:470 -> m
-    183:186:void refreshPlan():470 -> m
-    187:192:java.lang.String str(org.json.JSONObject,java.lang.String):469:469 -> m
-    187:192:void refreshPlan():469 -> m
-    193:198:java.lang.String str(org.json.JSONObject,java.lang.String):468:468 -> m
-    193:198:void refreshPlan():468 -> m
+    166:169:void refreshPlan():495 -> m
+    170:173:java.lang.String str(org.json.JSONObject,java.lang.String):493:493 -> m
+    170:173:void refreshPlan():493 -> m
+    174:177:java.lang.String str(org.json.JSONObject,java.lang.String):492:492 -> m
+    174:177:void refreshPlan():492 -> m
+    178:182:java.lang.String str(org.json.JSONObject,java.lang.String):488:488 -> m
+    178:182:void refreshPlan():488 -> m
+    183:186:java.lang.String str(org.json.JSONObject,java.lang.String):486:486 -> m
+    183:186:void refreshPlan():486 -> m
+    187:192:java.lang.String str(org.json.JSONObject,java.lang.String):485:485 -> m
+    187:192:void refreshPlan():485 -> m
+    193:198:java.lang.String str(org.json.JSONObject,java.lang.String):484:484 -> m
+    193:198:void refreshPlan():484 -> m
     1:5:java.lang.String str(org.json.JSONObject,java.lang.String):191:191 -> n
     1:5:void saveSavedTrajetos():191 -> n
     6:22:java.lang.String str(org.json.JSONObject,java.lang.String):192:192 -> n
@@ -617,62 +617,47 @@ com.rdrgs.trens.MainActivity -> com.rdrgs.trens.MainActivity:
     21:21:void showManageDialog$rebuildDialogItems(android.widget.LinearLayout,com.rdrgs.trens.MainActivity,android.app.AlertDialog):332 -> q
     22:22:java.lang.String str(org.json.JSONObject,java.lang.String):339:339 -> q
     22:22:void showManageDialog$rebuildDialogItems(android.widget.LinearLayout,com.rdrgs.trens.MainActivity,android.app.AlertDialog):339 -> q
-    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):426:426 -> r
-    1:6:java.lang.String slug(java.lang.String):426 -> r
-    7:8:java.lang.String str(org.json.JSONObject,java.lang.String):427:427 -> r
-    7:8:java.lang.String slug(java.lang.String):427 -> r
-    9:15:void kotlin.text.Regex.<init>(java.lang.String):90:90 -> r
-    9:15:java.lang.String slug(java.lang.String):427 -> r
-    16:18:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):0:0 -> r
-    16:18:java.lang.String slug(java.lang.String):427 -> r
-    19:31:java.lang.String str(org.json.JSONObject,java.lang.String):182:182 -> r
-    19:31:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):182 -> r
-    19:31:java.lang.String slug(java.lang.String):427 -> r
-    32:48:java.lang.String str(org.json.JSONObject,java.lang.String):427:427 -> r
-    32:48:java.lang.String slug(java.lang.String):427 -> r
-    49:50:java.lang.String str(org.json.JSONObject,java.lang.String):428:428 -> r
-    49:50:java.lang.String slug(java.lang.String):428 -> r
-    51:57:void kotlin.text.Regex.<init>(java.lang.String):90:90 -> r
-    51:57:java.lang.String slug(java.lang.String):428 -> r
-    58:60:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):0:0 -> r
-    58:60:java.lang.String slug(java.lang.String):428 -> r
-    61:74:java.lang.String str(org.json.JSONObject,java.lang.String):182:182 -> r
-    61:74:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):182 -> r
-    61:74:java.lang.String slug(java.lang.String):428 -> r
-    75:81:java.lang.String str(org.json.JSONObject,java.lang.String):428:428 -> r
-    75:81:java.lang.String slug(java.lang.String):428 -> r
-    82:95:java.lang.String kotlin.text.StringsKt__StringsKt.trim(java.lang.String,char[]):1637:1637 -> r
-    82:95:java.lang.String slug(java.lang.String):428 -> r
-    96:102:java.lang.String kotlin.text.StringsKt__StringsKt.trim(java.lang.String,char[]):1642:1642 -> r
-    96:102:java.lang.String slug(java.lang.String):428 -> r
-    103:130:int kotlin.collections.ArraysKt___ArraysKt.indexOf(char[],char):1671:1671 -> r
-    103:130:boolean kotlin.collections.ArraysKt___ArraysKt.contains(char[],char):580 -> r
-    103:130:java.lang.String kotlin.text.StringsKt__StringsKt.trim(java.lang.String,char[]):150 -> r
-    103:130:java.lang.String slug(java.lang.String):428 -> r
-    131:134:java.lang.String kotlin.text.StringsKt__StringsKt.trim(java.lang.String,char[]):1657:1657 -> r
-    131:134:java.lang.String slug(java.lang.String):428 -> r
-    135:139:java.lang.String kotlin.text.StringsKt__StringsKt.trim(java.lang.String,char[]):1635:1635 -> r
-    135:139:java.lang.String slug(java.lang.String):428 -> r
-    1:4:java.lang.String str(org.json.JSONObject,java.lang.String):431:431 -> s
-    1:4:com.rdrgs.trens.MainActivity$Station station(java.lang.String):431 -> s
+    1:6:java.lang.String str(org.json.JSONObject,java.lang.String):427:427 -> r
+    1:6:java.lang.String slug(java.lang.String):427 -> r
+    7:15:java.lang.String str(org.json.JSONObject,java.lang.String):428:428 -> r
+    7:15:java.lang.String slug(java.lang.String):428 -> r
+    16:27:java.lang.String str(org.json.JSONObject,java.lang.String):430:430 -> r
+    16:27:java.lang.String slug(java.lang.String):430 -> r
+    28:39:java.lang.String str(org.json.JSONObject,java.lang.String):431:431 -> r
+    28:39:java.lang.String slug(java.lang.String):431 -> r
+    40:59:java.lang.String str(org.json.JSONObject,java.lang.String):433:433 -> r
+    40:59:java.lang.String slug(java.lang.String):433 -> r
+    60:66:java.lang.String str(org.json.JSONObject,java.lang.String):435:435 -> r
+    60:66:java.lang.String slug(java.lang.String):435 -> r
+    67:73:java.lang.String str(org.json.JSONObject,java.lang.String):438:438 -> r
+    67:73:java.lang.String slug(java.lang.String):438 -> r
+    74:98:java.lang.String str(org.json.JSONObject,java.lang.String):442:442 -> r
+    74:98:java.lang.String slug(java.lang.String):442 -> r
+    99:103:java.lang.String str(org.json.JSONObject,java.lang.String):443:443 -> r
+    99:103:java.lang.String slug(java.lang.String):443 -> r
+    1:4:java.lang.String str(org.json.JSONObject,java.lang.String):447:447 -> s
+    1:4:com.rdrgs.trens.MainActivity$Station station(java.lang.String):447 -> s
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/String;)La0;"}
-    5:6:java.lang.String str(org.json.JSONObject,java.lang.String):432:432 -> s
-    5:6:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    5:6:java.lang.String str(org.json.JSONObject,java.lang.String):448:448 -> s
+    5:6:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
     7:23:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):295:295 -> s
-    7:23:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    7:23:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
     24:25:void <init>():30:30 -> s
     24:25:java.lang.String com.rdrgs.trens.MainActivity$Station.getSlug():30 -> s
-    24:25:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    24:25:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(2)"]}
-    26:31:java.lang.String str(org.json.JSONObject,java.lang.String):432:432 -> s
-    26:31:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    26:31:java.lang.String str(org.json.JSONObject,java.lang.String):448:448 -> s
+    26:31:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
     32:33:void <init>():30:30 -> s
     32:33:java.lang.String com.rdrgs.trens.MainActivity$Station.getName():30 -> s
-    32:33:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
-    34:45:java.lang.String str(org.json.JSONObject,java.lang.String):432:432 -> s
-    34:45:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    32:33:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
+    34:37:java.lang.String str(org.json.JSONObject,java.lang.String):448:448 -> s
+    34:37:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
+    38:45:java.lang.String str(org.json.JSONObject,java.lang.String):169:169 -> s
+    38:45:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169 -> s
+    38:45:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
     46:48:java.lang.Object kotlin.collections.CollectionsKt___CollectionsKt.find(java.lang.Iterable,kotlin.jvm.functions.Function1):296:296 -> s
-    46:48:com.rdrgs.trens.MainActivity$Station station(java.lang.String):432 -> s
+    46:48:com.rdrgs.trens.MainActivity$Station station(java.lang.String):448 -> s
     1:10:java.lang.String str(org.json.JSONObject,java.lang.String):102:102 -> t
     11:14:boolean kotlin.text.StringsKt__StringsKt.isBlank(java.lang.CharSequence):0:0 -> t
     11:14:java.lang.String str(org.json.JSONObject,java.lang.String):102 -> t
@@ -767,28 +752,28 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda10 -> l:
     26:29:void com.rdrgs.trens.MainActivity.onCreate$lambda$9(com.rdrgs.trens.MainActivity,android.view.View):137:137 -> onClick
     26:29:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
     30:31:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0:0 -> onClick
-    32:35:void com.rdrgs.trens.MainActivity.invert():437:437 -> onClick
+    32:35:void com.rdrgs.trens.MainActivity.invert():453:453 -> onClick
     32:35:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
     32:35:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    36:43:void com.rdrgs.trens.MainActivity.invert():437:437 -> onClick
+    36:43:void com.rdrgs.trens.MainActivity.invert():453:453 -> onClick
     36:43:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     36:43:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    44:62:void com.rdrgs.trens.MainActivity.invert():438:438 -> onClick
+    44:62:void com.rdrgs.trens.MainActivity.invert():454:454 -> onClick
     44:62:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     44:62:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    63:69:void com.rdrgs.trens.MainActivity.invert():439:439 -> onClick
+    63:69:void com.rdrgs.trens.MainActivity.invert():455:455 -> onClick
     63:69:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     63:69:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
     70:73:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136:136 -> onClick
     70:73:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    74:77:void com.rdrgs.trens.MainActivity.invert():439:439 -> onClick
+    74:77:void com.rdrgs.trens.MainActivity.invert():455:455 -> onClick
     74:77:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     74:77:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    78:85:void com.rdrgs.trens.MainActivity.invert():438:438 -> onClick
+    78:85:void com.rdrgs.trens.MainActivity.invert():454:454 -> onClick
     78:85:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     78:85:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    86:89:void com.rdrgs.trens.MainActivity.invert():437:437 -> onClick
+    86:89:void com.rdrgs.trens.MainActivity.invert():453:453 -> onClick
     86:89:void com.rdrgs.trens.MainActivity.onCreate$lambda$8(com.rdrgs.trens.MainActivity,android.view.View):136 -> onClick
     86:89:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
     90:93:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0:0 -> onClick
@@ -807,7 +792,7 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda10 -> l:
     156:172:void com.rdrgs.trens.MainActivity.saveCurrentTrajeto():240:240 -> onClick
     156:172:void com.rdrgs.trens.MainActivity.onCreate$lambda$11(com.rdrgs.trens.MainActivity,android.view.View):139 -> onClick
     156:172:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
-    173:188:void com.rdrgs.trens.MainActivity.saveCurrentTrajeto():591:591 -> onClick
+    173:188:void com.rdrgs.trens.MainActivity.saveCurrentTrajeto():615:615 -> onClick
     173:188:void com.rdrgs.trens.MainActivity.onCreate$lambda$11(com.rdrgs.trens.MainActivity,android.view.View):139 -> onClick
     173:188:void MainActivity$$ExternalSyntheticLambda10.onClick(android.view.View):0 -> onClick
     189:194:java.lang.String com.rdrgs.trens.MainActivity$SavedTrajeto.getOrigin():31:31 -> onClick
@@ -992,24 +977,24 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda22 -> s:
       # {"id":"com.android.tools.r8.synthesized"}
     10:10:void MainActivity$$ExternalSyntheticLambda22.<init>(com.rdrgs.trens.MainActivity,byte):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    10:16:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshPlan$lambda$46(com.rdrgs.trens.MainActivity,java.lang.String):479:479 -> a
+    10:16:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshPlan$lambda$46(com.rdrgs.trens.MainActivity,java.lang.String):495:495 -> a
     10:16:java.lang.Object MainActivity$$ExternalSyntheticLambda22.invoke():0 -> a
       # {"id":"com.android.tools.r8.synthesized"}
     17:20:java.lang.Object MainActivity$$ExternalSyntheticLambda22.invoke():0:0 -> a
     21:28:android.content.SharedPreferences com.rdrgs.trens.MainActivity.prefs_delegate$lambda$0(com.rdrgs.trens.MainActivity):37:37 -> a
     21:28:java.lang.Object MainActivity$$ExternalSyntheticLambda22.invoke():0 -> a
-    9:10:java.lang.Object kotlin.Result.unbox-impl():0:0 -> b
-    9:10:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406 -> b
+    7:8:java.lang.Object kotlin.Result.unbox-impl():0:0 -> b
+    7:8:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406 -> b
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/Object;)V"}
-    11:15:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32:32 -> b
-    11:15:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406 -> b
-    16:17:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406:406 -> b
-    18:34:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):407:407 -> b
-    35:39:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):408:408 -> b
-    40:45:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object):64:64 -> b
-    40:45:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):409 -> b
-    46:60:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):409:409 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Le0;)V"}
+    9:13:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32:32 -> b
+    9:13:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406 -> b
+    14:15:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):406:406 -> b
+    16:32:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):407:407 -> b
+    33:37:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):408:408 -> b
+    38:43:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object):64:64 -> b
+    38:43:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):409 -> b
+    44:58:kotlin.Unit com.rdrgs.trens.MainActivity.loadStations$lambda$38(com.rdrgs.trens.MainActivity,kotlin.Result):409:409 -> b
 com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda23 -> t:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
@@ -1054,225 +1039,122 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda26 -> v:
       # {"id":"com.android.tools.r8.synthesized"}
     1:10:void MainActivity$$ExternalSyntheticLambda26.<init>(int,com.rdrgs.trens.MainActivity,byte):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    1:1:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):461:461 -> b
-    1:1:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):477:477 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Le0;)V"}
     2:2:java.lang.Object kotlin.Result.unbox-impl():0:0 -> b
-    2:2:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
+    2:2:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    2:2:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
     3:3:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32:32 -> b
-    3:3:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    3:3:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    4:4:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462:462 -> b
-    4:4:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    5:7:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):487:489 -> b
-    5:7:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    5:7:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    8:9:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):492:493 -> b
-    8:9:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    8:9:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    10:10:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):497:497 -> b
-    10:10:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    10:10:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
+    3:3:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    4:4:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478:478 -> b
+    5:7:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):503:505 -> b
+    5:7:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    8:9:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):508:509 -> b
+    8:9:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    10:10:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):513:513 -> b
+    10:10:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
     11:11:android.widget.TextView com.rdrgs.trens.MainActivity.labelSubheadBold(java.lang.String):68:68 -> b
-    11:11:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):497 -> b
-    11:11:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    11:11:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    12:12:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):498:498 -> b
-    12:12:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    12:12:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    13:13:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):500:500 -> b
-    13:13:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    13:13:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    14:16:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):502:504 -> b
-    14:16:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    14:16:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    17:18:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):507:508 -> b
-    17:18:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    17:18:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    19:19:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):510:510 -> b
-    19:19:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    19:19:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    20:22:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):512:514 -> b
-    20:22:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    20:22:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    23:23:java.util.List kotlin.collections.ArraysKt___ArraysKt.filterNotNull(java.lang.Object[]):4235:4235 -> b
-    23:23:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOfNotNull(java.lang.Object[]):140 -> b
-    23:23:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):511 -> b
-    23:23:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    23:23:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    24:24:java.util.Collection kotlin.collections.ArraysKt___ArraysKt.filterNotNullTo(java.lang.Object[],java.util.Collection):4244:4244 -> b
-    24:24:java.util.List kotlin.collections.ArraysKt___ArraysKt.filterNotNull(java.lang.Object[]):4235 -> b
-    24:24:java.util.List kotlin.collections.CollectionsKt__CollectionsKt.listOfNotNull(java.lang.Object[]):140 -> b
-    24:24:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):511 -> b
-    24:24:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    24:24:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    25:25:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618:3618 -> b
-    25:25:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    25:25:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    25:25:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    25:25:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    26:26:java.lang.Appendable kotlin.collections.CollectionsKt___CollectionsKt.joinTo(java.lang.Iterable,java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3596:3596 -> b
-    26:26:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618 -> b
-    26:26:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    26:26:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    26:26:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    26:26:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    27:28:java.lang.Appendable kotlin.collections.CollectionsKt___CollectionsKt.joinTo(java.lang.Iterable,java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3598:3599 -> b
-    27:28:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618 -> b
-    27:28:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    27:28:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    27:28:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    27:28:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    29:31:void kotlin.text.StringsKt__AppendableKt.appendElement(java.lang.Appendable,java.lang.Object,kotlin.jvm.functions.Function1):85:87 -> b
-    29:31:java.lang.Appendable kotlin.collections.CollectionsKt___CollectionsKt.joinTo(java.lang.Iterable,java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3601 -> b
-    29:31:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618 -> b
-    29:31:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    29:31:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    29:31:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    29:31:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    32:32:java.lang.Appendable kotlin.collections.CollectionsKt___CollectionsKt.joinTo(java.lang.Iterable,java.lang.Appendable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3605:3605 -> b
-    32:32:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618 -> b
-    32:32:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    32:32:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    32:32:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    32:32:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    33:33:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1):3618:3618 -> b
-    33:33:java.lang.String kotlin.collections.CollectionsKt___CollectionsKt.joinToString$default(java.lang.Iterable,java.lang.CharSequence,java.lang.CharSequence,java.lang.CharSequence,int,java.lang.CharSequence,kotlin.jvm.functions.Function1,int,java.lang.Object):3617 -> b
-    33:33:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):515 -> b
-    33:33:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    33:33:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    34:34:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):520:520 -> b
-    34:34:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    34:34:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    35:35:android.widget.TextView com.rdrgs.trens.MainActivity.labelEta(java.lang.String):70:70 -> b
-    35:35:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):517 -> b
-    35:35:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    35:35:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    36:37:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):517:518 -> b
-    36:37:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    36:37:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    38:38:android.widget.TextView com.rdrgs.trens.MainActivity.labelSubhead(java.lang.String):69:69 -> b
-    38:38:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):518 -> b
-    38:38:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    38:38:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    39:39:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):518:518 -> b
-    39:39:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    39:39:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    40:40:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):517:517 -> b
-    40:40:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    40:40:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    41:41:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):520:520 -> b
-    41:41:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    41:41:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    42:42:android.widget.TextView com.rdrgs.trens.MainActivity.labelBodyItem(java.lang.String):71:71 -> b
-    42:42:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):520 -> b
-    42:42:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    42:42:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    43:43:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):520:520 -> b
-    43:43:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    43:43:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    44:45:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):523:524 -> b
-    44:45:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    44:45:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    46:46:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> b
-    46:46:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):524 -> b
-    46:46:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    46:46:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    47:57:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):525:535 -> b
-    47:57:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    47:57:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    58:58:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):538:538 -> b
-    58:58:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    58:58:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    59:59:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):535:535 -> b
-    59:59:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    59:59:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    60:60:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):540:540 -> b
-    60:60:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    60:60:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    61:61:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):500:500 -> b
-    61:61:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    61:61:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    62:62:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):494:494 -> b
-    62:62:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    62:62:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    63:63:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):487:487 -> b
-    63:63:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    63:63:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    64:64:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object) -> b
-    64:64:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462 -> b
-    64:64:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    65:65:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):462:462 -> b
-    65:65:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    66:66:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0:0 -> b
-    67:67:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):480:480 -> b
-    67:67:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    68:68:java.lang.Object kotlin.Result.unbox-impl():0:0 -> b
-    68:68:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
+    11:11:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):513 -> b
+    11:11:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    12:12:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):514:514 -> b
+    12:12:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    13:13:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):516:516 -> b
+    13:13:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    14:16:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):518:520 -> b
+    14:16:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    17:18:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):523:524 -> b
+    17:18:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    19:29:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):526:536 -> b
+    19:29:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    30:30:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):532:532 -> b
+    30:30:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    31:31:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):544:544 -> b
+    31:31:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    32:32:android.widget.TextView com.rdrgs.trens.MainActivity.labelEta(java.lang.String):70:70 -> b
+    32:32:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):541 -> b
+    32:32:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    33:34:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):541:542 -> b
+    33:34:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    35:35:android.widget.TextView com.rdrgs.trens.MainActivity.labelSubhead(java.lang.String):69:69 -> b
+    35:35:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):542 -> b
+    35:35:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    36:36:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):542:542 -> b
+    36:36:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    37:37:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):541:541 -> b
+    37:37:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    38:38:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):544:544 -> b
+    38:38:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    39:39:android.widget.TextView com.rdrgs.trens.MainActivity.labelBodyItem(java.lang.String):71:71 -> b
+    39:39:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):544 -> b
+    39:39:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    40:40:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):544:544 -> b
+    40:40:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    41:42:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):547:548 -> b
+    41:42:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    43:43:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> b
+    43:43:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):548 -> b
+    43:43:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    44:54:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):549:559 -> b
+    44:54:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    55:55:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):562:562 -> b
+    55:55:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    56:56:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):559:559 -> b
+    56:56:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    57:57:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):564:564 -> b
+    57:57:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    58:58:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):516:516 -> b
+    58:58:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    59:59:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):510:510 -> b
+    59:59:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    60:60:void com.rdrgs.trens.MainActivity.renderNext(org.json.JSONObject):503:503 -> b
+    60:60:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    61:61:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object):64:64 -> b
+    61:61:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478 -> b
+    62:62:kotlin.Unit com.rdrgs.trens.MainActivity.refreshNext$lambda$45(int,com.rdrgs.trens.MainActivity,kotlin.Result):478:478 -> b
+    63:63:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):496:496 -> b
+    64:64:java.lang.Object kotlin.Result.unbox-impl():0:0 -> b
+    64:64:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    68:68:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    69:69:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32:32 -> b
-    69:69:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    69:69:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    70:70:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481:481 -> b
-    70:70:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    71:73:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):545:547 -> b
-    71:73:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    71:73:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    74:75:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):550:551 -> b
-    74:75:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    74:75:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    76:82:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):555:561 -> b
-    76:82:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    76:82:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    83:83:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):563:563 -> b
-    83:83:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    83:83:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    84:91:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):565:572 -> b
-    84:91:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    84:91:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    92:92:android.widget.TextView com.rdrgs.trens.MainActivity.labelLegItem(java.lang.String):72:72 -> b
-    92:92:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):573 -> b
-    92:92:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    92:92:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    93:93:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):574:574 -> b
-    93:93:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    93:93:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    94:94:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):573:573 -> b
-    94:94:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    94:94:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    95:96:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):577:578 -> b
-    95:96:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    95:96:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    97:99:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):580:582 -> b
-    97:99:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    97:99:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    100:100:android.widget.TextView com.rdrgs.trens.MainActivity.labelWarning(java.lang.String):73:73 -> b
-    100:100:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):582 -> b
-    100:100:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    100:100:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    101:101:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):582:582 -> b
-    101:101:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    101:101:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    102:102:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):585:585 -> b
-    102:102:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    102:102:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    103:103:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):557:557 -> b
-    103:103:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    103:103:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    104:104:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):552:552 -> b
-    104:104:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    104:104:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    105:105:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):545:545 -> b
-    105:105:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    105:105:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    106:106:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object):64:64 -> b
-    106:106:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481 -> b
-    106:106:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
-    107:107:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):481:481 -> b
-    107:107:void MainActivity$$ExternalSyntheticLambda26.invoke(java.lang.Object):0 -> b
+    65:65:boolean kotlin.Result.isSuccess-impl(java.lang.Object):32:32 -> b
+    65:65:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    66:66:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497:497 -> b
+    67:69:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):569:571 -> b
+    67:69:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    70:71:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):574:575 -> b
+    70:71:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    72:78:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):579:585 -> b
+    72:78:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    79:79:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):587:587 -> b
+    79:79:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    80:87:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):589:596 -> b
+    80:87:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    88:88:android.widget.TextView com.rdrgs.trens.MainActivity.labelLegItem(java.lang.String):72:72 -> b
+    88:88:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):597 -> b
+    88:88:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    89:89:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):598:598 -> b
+    89:89:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    90:90:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):597:597 -> b
+    90:90:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    91:92:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):601:602 -> b
+    91:92:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    93:95:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):604:606 -> b
+    93:95:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    96:96:android.widget.TextView com.rdrgs.trens.MainActivity.labelWarning(java.lang.String):73:73 -> b
+    96:96:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):606 -> b
+    96:96:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    97:97:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):606:606 -> b
+    97:97:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    98:98:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):609:609 -> b
+    98:98:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    99:99:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):581:581 -> b
+    99:99:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    100:100:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):576:576 -> b
+    100:100:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    101:101:void com.rdrgs.trens.MainActivity.renderPlan(org.json.JSONObject):569:569 -> b
+    101:101:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    102:102:java.lang.Throwable kotlin.Result.exceptionOrNull-impl(java.lang.Object):64:64 -> b
+    102:102:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497 -> b
+    103:103:kotlin.Unit com.rdrgs.trens.MainActivity.refreshPlan$lambda$49(int,com.rdrgs.trens.MainActivity,kotlin.Result):497:497 -> b
 com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda28 -> w:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
@@ -1327,12 +1209,12 @@ com.rdrgs.trens.MainActivity$$ExternalSyntheticLambda6 -> y:
       # {"id":"com.android.tools.r8.synthesized"}
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/rdrgs/trens/MainActivity;La0;La0;)V"}
     3:10:java.lang.String com.rdrgs.trens.MainActivity$Station.getId():30:30 -> a
-    3:10:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):460 -> a
+    3:10:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):476 -> a
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
       # {"id":"com.android.tools.r8.residualsignature","signature":"()Ljava/lang/Object;"}
-    11:33:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):460:460 -> a
+    11:33:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):476:476 -> a
     34:38:org.json.JSONObject com.rdrgs.trens.MainActivity.api$default(com.rdrgs.trens.MainActivity,java.lang.String,java.lang.String,int,java.lang.Object):378:378 -> a
-    34:38:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):460 -> a
+    34:38:org.json.JSONObject com.rdrgs.trens.MainActivity.refreshNext$lambda$42(com.rdrgs.trens.MainActivity,com.rdrgs.trens.MainActivity$Station,com.rdrgs.trens.MainActivity$Station):476 -> a
 com.rdrgs.trens.MainActivity$SavedTrajeto -> z:
 # {"id":"sourceFile","fileName":"MainActivity.kt"}
     java.lang.String name -> a
@@ -1551,7 +1433,7 @@ kotlin.jvm.functions.Function0 -> d:
 kotlin.jvm.functions.Function1 -> e:
 # {"id":"sourceFile","fileName":"Functions.kt"}
     java.lang.Object invoke(java.lang.Object) -> b
-      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/Object;)V"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Le0;)V"}
 kotlin.jvm.internal.Intrinsics -> h:
 # {"id":"sourceFile","fileName":"Intrinsics.java"}
     java.lang.Object[] kotlin.jvm.internal.CollectionToArray.EMPTY -> a
@@ -1685,8 +1567,6 @@ kotlin.text.Charsets -> a:
     30:38:void <clinit>():48:48 -> <clinit>
     39:47:void <clinit>():55:55 -> <clinit>
     48:57:void <clinit>():61:61 -> <clinit>
-kotlin.text.Regex -> R8$$REMOVED$$CLASS$$18:
-# {"id":"sourceFile","fileName":"Regex.kt"}
 kotlin.text.StringsKt__IndentKt -> f0:
 # {"id":"sourceFile","fileName":"Indent.kt"}
 kotlin.text.StringsKt__RegexExtensionsJVMKt -> g0:
@@ -1707,5 +1587,5 @@ kotlin.text.StringsKt__StringsKt -> l0:
     24:53:boolean kotlin.text.CharsKt__CharJVMKt.isWhitespace(char):103:103 -> d
     24:53:java.lang.CharSequence trim(java.lang.CharSequence):175 -> d
     54:58:java.lang.CharSequence trim(java.lang.CharSequence):1701:1701 -> d
-kotlin.text.StringsKt___StringsKt -> R8$$REMOVED$$CLASS$$19:
+kotlin.text.StringsKt___StringsKt -> R8$$REMOVED$$CLASS$$18:
 # {"id":"sourceFile","fileName":"_Strings.kt"}

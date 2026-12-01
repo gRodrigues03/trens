@@ -75,6 +75,7 @@ kotlin {
             "-Xno-call-assertions",
             "-Xno-param-assertions",
             "-Xno-receiver-assertions",
+            "-Xno-source-debug-extension",
         )
     }
 }

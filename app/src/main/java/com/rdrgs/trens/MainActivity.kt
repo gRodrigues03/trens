@@ -423,9 +423,25 @@ class MainActivity : Activity() {
         refreshAll()
     }
 
-    private fun slug(s: String) = Normalizer.normalize(s, Normalizer.Form.NFD)
-        .replace(Regex("\\p{Mn}+"), "").lowercase().trim()
-        .replace(Regex("[^a-z0-9]+"), "-").trim('-')
+    private fun slug(s: String): String {
+        val norm = Normalizer.normalize(s, Normalizer.Form.NFD)
+        val sb = StringBuilder(norm.length)
+        var lastWasDash = true
+        for (i in 0 until norm.length) {
+            val ch = norm[i]
+            if (ch.code in 0x0300..0x036F) continue
+            val c = ch.lowercaseChar()
+            if (c in 'a'..'z' || c in '0'..'9') {
+                sb.append(c)
+                lastWasDash = false
+            } else if (!lastWasDash) {
+                sb.append('-')
+                lastWasDash = true
+            }
+        }
+        if (sb.isNotEmpty() && sb[sb.length - 1] == '-') sb.deleteCharAt(sb.length - 1)
+        return sb.toString()
+    }
 
     private fun station(text: String): Station? {
         val s = slug(text)
@@ -508,11 +524,19 @@ class MainActivity : Activity() {
                 else -> "em $m min"
             }
             val conf = d.str("confidence")
-            val parts = listOfNotNull(
-                d.str("departureTime"), d.str("trainCode"), d.str("trainType"),
-                d.str("platformLabel")?.let { "plataforma $it" },
-                if (conf == "live") "ao vivo" else conf
-            ).joinToString(" · ")
+            val p1 = d.str("departureTime")
+            val p2 = d.str("trainCode")
+            val p3 = d.str("trainType")
+            val p4 = d.str("platformLabel")?.let { "plataforma $it" }
+            val p5 = if (conf == "live") "ao vivo" else conf
+            val parts = buildString {
+                for (p in arrayOf(p1, p2, p3, p4, p5)) {
+                    if (!p.isNullOrEmpty()) {
+                        if (isNotEmpty()) append(" · ")
+                        append(p)
+                    }
+                }
+            }
             if (i == 0) {
                 nextBox.addView(labelEta(eta))
                 nextBox.addView(labelSubhead(parts))

@@ -9,7 +9,7 @@
 # Optimization settings
 -dontusemixedcaseclassnames
 -overloadaggressively
--optimizationpasses 5
+-optimizationpasses 7
 
 # Strip source file, line numbers, annotations and unused debug metadata
 -renamesourcefileattribute ''
