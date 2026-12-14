@@ -1,36 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/black"
-    android:orientation="vertical">
-
-    <!-- App Header Bar -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:fontFamily="serif-monospace"
-        android:paddingHorizontal="4dp"
-        android:paddingBottom="12dp"
-        android:text="trens"
-        android:textColor="#EEEEEE"
-        android:textSize="22sp"
-        android:textStyle="normal" />
-
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:overScrollMode="never">
+    android:clipToPadding="false"
+    android:descendantFocusability="beforeDescendants"
+    android:focusableInTouchMode="true"
+    android:overScrollMode="never">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
             android:orientation="vertical">
+
+            <!-- App Header Bar -->
+            <TextView
+                android:id="@+id/header"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="serif-monospace"
+                android:paddingHorizontal="4dp"
+                android:paddingBottom="12dp"
+                android:text="trens"
+                android:textColor="#EEEEEE"
+                android:textSize="22sp"
+                android:textStyle="normal" />
 
             <!-- Station Selection Card -->
             <LinearLayout
+                android:id="@+id/cardTrajeto"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="12dp"
@@ -66,6 +67,7 @@
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="4dp"
                         android:text="★ Salvar"
+                        android:textAllCaps="false"
                         android:textColor="#AAAAAA"
                         android:textSize="12sp" />
 
@@ -80,6 +82,7 @@
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="4dp"
                         android:text="Organizar"
+                        android:textAllCaps="false"
                         android:textColor="#AAAAAA"
                         android:textSize="12sp"
                         android:visibility="gone" />
@@ -187,6 +190,7 @@
                     android:paddingHorizontal="8dp"
                     android:paddingVertical="4dp"
                     android:text="↻ Atualizar"
+                    android:textAllCaps="false"
                     android:textColor="#AAAAAA"
                     android:textSize="13sp" />
             </LinearLayout>
@@ -212,6 +216,7 @@
                 android:textStyle="bold" />
 
             <LinearLayout
+                android:id="@+id/cardPlan"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="12dp"
@@ -220,6 +225,7 @@
                 android:padding="16dp">
 
                 <LinearLayout
+                    android:id="@+id/dateTimeRow"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal">
@@ -232,6 +238,7 @@
                         android:layout_weight="1"
                         android:background="@drawable/bg_chip"
                         android:hint="Data (AAAA-MM-DD)"
+                        android:inputType="datetime"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="10dp"
                         android:singleLine="true"
@@ -247,6 +254,7 @@
                         android:layout_weight="1"
                         android:background="@drawable/bg_chip"
                         android:hint="Hora (HH:MM)"
+                        android:inputType="datetime"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="10dp"
                         android:singleLine="true"
@@ -262,6 +270,7 @@
                     android:layout_marginTop="12dp"
                     android:background="@drawable/bg_btn_primary"
                     android:text="Buscar plano"
+                    android:textAllCaps="false"
                     android:textColor="#121212"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -277,29 +286,29 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
                 android:orientation="vertical"
                 android:paddingTop="8dp"
                 android:paddingBottom="26dp">
 
                 <TextView
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="serif-monospace"
+                    android:gravity="center_horizontal"
                     android:text="rdrgs"
-                    android:textAlignment="center"
                     android:textColor="#EEEEEE"
                     android:textSize="20sp" />
 
                 <TextView
-                    android:layout_width="match_parent"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="sans-serif-light"
+                    android:gravity="center_horizontal"
                     android:text="Gabriel Rodrigues"
-                    android:textAlignment="center"
                     android:textColor="#AAAAAA"
                     android:textSize="12sp" />
             </LinearLayout>
 
         </LinearLayout>
-    </ScrollView>
-</LinearLayout>
+</ScrollView>

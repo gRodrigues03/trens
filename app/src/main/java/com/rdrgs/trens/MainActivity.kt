@@ -32,6 +32,7 @@ class MainActivity : Activity() {
 
     private var stations = emptyList<Station>()
     private var resumed = false
+    private var isWatch = false
     private var nextSeq = 0
     private var planSeq = 0
     private val prefs by lazy { getSharedPreferences("trens", MODE_PRIVATE) }
@@ -67,7 +68,7 @@ class MainActivity : Activity() {
 
     private fun labelSubheadBold(s: String): TextView = label(s, size = 15f, bold = true)
     private fun labelSubhead(s: String): TextView = label(s, color = 0xFFAAAAAA.toInt(), size = 15f)
-    private fun labelEta(s: String): TextView = label(s, color = 0xFFFBBF24.toInt(), size = 38f, bold = true, topPaddingDp = 4)
+    private fun labelEta(s: String): TextView = label(s, color = 0xFFFBBF24.toInt(), size = if (isWatch) 30f else 38f, bold = true, topPaddingDp = 4)
     private fun labelBodyItem(s: String): TextView = label(s, color = 0xFFAAAAAA.toInt(), topPaddingDp = 6)
     private fun labelLegItem(s: String): TextView = label(s, topPaddingDp = 4)
     private fun labelWarning(s: String): TextView = label(s, color = 0xFFFDE68A.toInt(), topPaddingDp = 4)
@@ -87,15 +88,50 @@ class MainActivity : Activity() {
             setOnClickListener { onClick() }
         }
 
-    private fun setupStationField(field: AutoCompleteTextView) {
-        field.onItemClickListener = AdapterView.OnItemClickListener { _, _, _, _ ->
-            (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(
-                field.windowToken,
-                0
-            )
-            field.clearFocus()
-            refreshAll()
+    private fun setupStationField(field: AutoCompleteTextView, isOrigin: Boolean) {
+        if (isWatch) {
+            field.inputType = android.text.InputType.TYPE_NULL
+            field.isFocusable = false
+            field.isFocusableInTouchMode = false
+            field.isCursorVisible = false
+            field.setOnClickListener { openStationPicker(isOrigin) }
+        } else {
+            field.onItemClickListener = AdapterView.OnItemClickListener { _, _, _, _ ->
+                (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(
+                    field.windowToken,
+                    0
+                )
+                field.clearFocus()
+                refreshAll()
+            }
         }
+    }
+
+    private fun openStationPicker(isOrigin: Boolean) {
+        if (stations.isEmpty()) return
+        val req = if (isOrigin) 1 else 2
+        val field = if (isOrigin) origin else dest
+        val title = if (isOrigin) "Origem" else "Destino"
+        val i = android.content.Intent(this, StationPickerActivity::class.java)
+            .putExtra("title", title)
+            .putExtra("selected", field.text.toString())
+            .putStringArrayListExtra("stations", ArrayList(stations.map { it.name }))
+        @Suppress("DEPRECATION")
+        startActivityForResult(i, req)
+    }
+
+    @Suppress("OVERRIDE_DEPRECATION")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: android.content.Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        if (resultCode != RESULT_OK) return
+        val name = data?.getStringExtra("station") ?: return
+        when (requestCode) {
+            1 -> origin.setText(name, false)
+            2 -> dest.setText(name, false)
+            else -> return
+        }
+        resumed = false
+        refreshAll()
     }
 
     private fun JSONObject.str(key: String): String? =
@@ -123,15 +159,46 @@ class MainActivity : Activity() {
         val btnRefresh = findViewById<Button>(R.id.btnRefresh)
         val btnPlan = findViewById<Button>(R.id.btnPlan)
         val btnSaveTrajeto = findViewById<Button>(R.id.btnSaveTrajeto)
-        val root = findViewById<View>(R.id.root)
+        val root = findViewById<android.widget.ScrollView>(R.id.root)
+
+        val cfg = resources.configuration
+        isWatch = (cfg.uiMode and android.content.res.Configuration.UI_MODE_TYPE_MASK) ==
+            android.content.res.Configuration.UI_MODE_TYPE_WATCH
+        val isRound = cfg.isScreenRound
+        val dm = resources.displayMetrics
+        val d = dm.density
+
+        if (isWatch || isRound) {
+            findViewById<TextView>(R.id.header).gravity = android.view.Gravity.CENTER_HORIZONTAL
+            val p12 = (12 * d).toInt()
+            for (id in intArrayOf(R.id.cardTrajeto, R.id.nextBox, R.id.cardPlan)) {
+                findViewById<View>(id).setPadding(p12, p12, p12, p12)
+            }
+            findViewById<LinearLayout>(R.id.dateTimeRow).orientation = LinearLayout.VERTICAL
+            val p8 = (8 * d).toInt()
+            date.layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { bottomMargin = p8 }
+            time.layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            )
+            val invSize = (38 * d).toInt()
+            btnInvert.layoutParams = (btnInvert.layoutParams as LinearLayout.LayoutParams).apply {
+                width = invSize
+                height = invSize
+                marginStart = (6 * d).toInt()
+            }
+        }
 
         origin.setText(prefs.getString("o", "Queimados")!!, false)
         dest.setText(prefs.getString("d", "Edson Passos")!!, false)
         date.setText(now("yyyy-MM-dd"))
         time.setText(now("HH:mm"))
 
-        setupStationField(origin)
-        setupStationField(dest)
+        setupStationField(origin, true)
+        setupStationField(dest, false)
 
         btnInvert.setOnClickListener { invert(); refreshAll() }
         btnRefresh.setOnClickListener { refreshNext() }
@@ -139,20 +206,74 @@ class MainActivity : Activity() {
         btnSaveTrajeto.setOnClickListener { saveCurrentTrajeto() }
         btnManageTrajetos.setOnClickListener { showManageDialog() }
 
-        // Modern edge-to-edge insets handling
+        root.setOnGenericMotionListener { v, ev ->
+            if (ev.action == android.view.MotionEvent.ACTION_SCROLL &&
+                ev.isFromSource(android.view.InputDevice.SOURCE_ROTARY_ENCODER)
+            ) {
+                val delta = -ev.getAxisValue(android.view.MotionEvent.AXIS_SCROLL) * (48 * d)
+                v.scrollBy(0, delta.toInt())
+                true
+            } else false
+        }
+        root.requestFocus()
+
+        val baseH = if (isRound) (dm.widthPixels * 0.035f).toInt() else if (isWatch) (8 * d).toInt() else (12 * d).toInt()
+        val baseTop = if (isRound) (dm.heightPixels * 0.08f).toInt() else if (isWatch) (8 * d).toInt() else (12 * d).toInt()
+        val baseBot = if (isRound) (dm.heightPixels * 0.16f).toInt() else if (isWatch) (16 * d).toInt() else (12 * d).toInt()
+        root.setPadding(baseH, baseTop, baseH, baseBot)
+
+        if (isWatch || isRound) {
+            val content = root.getChildAt(0) as android.view.ViewGroup
+            fun scaleView(v: View, topInRoot: Float) {
+                if (v.visibility != View.VISIBLE) return
+                val vh = v.height.toFloat()
+                val cy = root.height * 0.5f
+                if (vh <= 0f || cy <= 0f) return
+                val centerY = topInRoot + vh * 0.5f - root.scrollY
+                val signed = ((centerY - cy) / cy).coerceIn(-1f, 1f)
+                val t = kotlin.math.abs(signed)
+                val scale = 1f - 0.28f * t * t
+                v.pivotX = v.width * 0.5f
+                v.pivotY = vh * (0.5f - 0.45f * signed)
+                v.scaleX = scale
+                v.scaleY = scale
+                v.alpha = 1f - 0.45f * t * t
+            }
+            fun applyFisheye() {
+                val base = content.top.toFloat()
+                for (i in 0 until content.childCount) {
+                    val child = content.getChildAt(i)
+                    if (child === planBox) {
+                        val pTop = base + child.top
+                        for (j in 0 until planBox.childCount) {
+                            val card = planBox.getChildAt(j)
+                            scaleView(card, pTop + card.top)
+                        }
+                    } else {
+                        scaleView(child, base + child.top)
+                    }
+                }
+            }
+            root.viewTreeObserver.addOnScrollChangedListener { applyFisheye() }
+            content.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ -> applyFisheye() }
+        }
+
         if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.R) {
-            root.setOnApplyWindowInsetsListener { v, windowInsets ->
-                val bars = windowInsets.getInsets(android.view.WindowInsets.Type.systemBars())
-                val p16 = 16
-                v.setPadding(p16 + bars.left, p16 + bars.top, p16 + bars.right, 0)
-                windowInsets
+            root.setOnApplyWindowInsetsListener { v, wi ->
+                val bars = wi.getInsets(android.view.WindowInsets.Type.systemBars())
+                v.setPadding(baseH + bars.left, baseTop + bars.top, baseH + bars.right, baseBot + bars.bottom)
+                wi
             }
         } else {
             @Suppress("DEPRECATION")
-            root.setOnApplyWindowInsetsListener { v, insets ->
-                val p16 = 16
-                v.setPadding(p16 + insets.systemWindowInsetLeft, p16 + insets.systemWindowInsetTop, p16 + insets.systemWindowInsetRight, 0)
-                insets
+            root.setOnApplyWindowInsetsListener { v, wi ->
+                v.setPadding(
+                    baseH + wi.systemWindowInsetLeft,
+                    baseTop + wi.systemWindowInsetTop,
+                    baseH + wi.systemWindowInsetRight,
+                    baseBot + wi.systemWindowInsetBottom
+                )
+                wi
             }
         }
 
@@ -218,6 +339,10 @@ class MainActivity : Activity() {
                 val p12 = (12 * resources.displayMetrics.density).toInt()
                 val p6 = (6 * resources.displayMetrics.density).toInt()
                 setPadding(p12, p6, p12, p6)
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { marginEnd = p6 }
                 setOnClickListener {
                     origin.setText(item.origin, false)
                     dest.setText(item.dest, false)
@@ -260,10 +385,11 @@ class MainActivity : Activity() {
             val p = (16 * resources.displayMetrics.density).toInt()
             setPadding(p, p, p, p)
         }
+        val scroll = android.widget.ScrollView(this).apply { addView(container) }
 
         val dialog = AlertDialog.Builder(this)
             .setTitle("Organizar Trajetos")
-            .setView(container)
+            .setView(scroll)
             .setPositiveButton("Fechar", null)
             .create()
 
@@ -277,20 +403,28 @@ class MainActivity : Activity() {
             for (i in savedTrajetos.indices) {
                 val item = savedTrajetos[i]
                 val row = LinearLayout(this).apply {
-                    orientation = LinearLayout.HORIZONTAL
-                    gravity = android.view.Gravity.CENTER_VERTICAL
+                    orientation = if (isWatch) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
+                    gravity = if (isWatch) android.view.Gravity.START else android.view.Gravity.CENTER_VERTICAL
                     setPadding(0, 8, 0, 8)
                 }
 
                 val titleTv = TextView(this).apply {
                     text = item.name
                     textSize = 14f
-                    layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                    layoutParams = if (isWatch) {
+                        LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+                    } else {
+                        LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+                    }
                 }
                 row.addView(titleTv)
 
+                val btns = if (isWatch) LinearLayout(this).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                }.also { row.addView(it) } else row
+
                 if (i > 0) {
-                    row.addView(borderlessBtn("▲") {
+                    btns.addView(borderlessBtn("▲") {
                         val temp = savedTrajetos[i]
                         savedTrajetos[i] = savedTrajetos[i - 1]
                         savedTrajetos[i - 1] = temp
@@ -301,7 +435,7 @@ class MainActivity : Activity() {
                 }
 
                 if (i < savedTrajetos.lastIndex) {
-                    row.addView(borderlessBtn("▼") {
+                    btns.addView(borderlessBtn("▼") {
                         val temp = savedTrajetos[i]
                         savedTrajetos[i] = savedTrajetos[i + 1]
                         savedTrajetos[i + 1] = temp
@@ -311,7 +445,7 @@ class MainActivity : Activity() {
                     })
                 }
 
-                row.addView(borderlessBtn("✏") {
+                btns.addView(borderlessBtn("✏") {
                     val input = EditText(this@MainActivity).apply { setText(item.name) }
                     AlertDialog.Builder(this@MainActivity)
                         .setTitle("Nome do Trajeto")
@@ -329,7 +463,7 @@ class MainActivity : Activity() {
                         .show()
                 })
 
-                row.addView(borderlessBtn("✕") {
+                btns.addView(borderlessBtn("✕") {
                     savedTrajetos.removeAt(i)
                     saveSavedTrajetos()
                     updateSavedChipsUI()
@@ -416,9 +550,11 @@ class MainActivity : Activity() {
             val o = arr.getJSONObject(it)
             Station(o.getString("id"), o.getString("name"), o.getString("slug"))
         }
-        val names = stations.map { it.name }
-        for (v in listOf(origin, dest)) {
-            v.setAdapter(ArrayAdapter(this, android.R.layout.simple_dropdown_item_1line, names))
+        if (!isWatch) {
+            val names = stations.map { it.name }
+            for (v in listOf(origin, dest)) {
+                v.setAdapter(ArrayAdapter(this, android.R.layout.simple_dropdown_item_1line, names))
+            }
         }
         refreshAll()
     }
@@ -579,7 +715,12 @@ class MainActivity : Activity() {
         for (i in 0 until opts.length()) {
             val x = opts.getJSONObject(i)
             val card = layoutInflater.inflate(R.layout.item_plan_card, planBox, false)
+            if (isWatch) {
+                val p12 = (12 * resources.displayMetrics.density).toInt()
+                card.setPadding(p12, p12, p12, p12)
+            }
             val tvCardTitle = card.findViewById<TextView>(R.id.tvCardTitle)
+            if (isWatch) tvCardTitle.textSize = 16f
             val legsBox = card.findViewById<LinearLayout>(R.id.legsBox)
             val tvLastTrip = card.findViewById<TextView>(R.id.tvLastTrip)
             val warningsBox = card.findViewById<LinearLayout>(R.id.warningsBox)
